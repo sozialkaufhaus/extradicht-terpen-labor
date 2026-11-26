@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kraut Kurier // ExtraDicht – Terpen-Labor</title>
+  <link rel="stylesheet" href="css/styles.css?v=20261126" />
+</head>
+<body class="crt-enabled">
+  <!-- Top Bureaucratic Terminal Bar -->
+  <header class="top-bar">
+    <div class="brand-block">
+      <img src="assets/krautkurier-logo.webp" alt="Kraut Kurier Logo" class="brand-logo" />
+      <div class="brand-badge">TERPEN-LABOR</div>
+      <h1 class="brand-title">EXTRADICHT // SCHALTER</h1>
+    </div>
+
+    <div class="hud-stats" aria-label="Schicht-Status">
+      <div class="hud-cell">
+        <span class="hud-label">SCHICHT</span>
+        <span class="hud-value" id="hud-shift">1</span>
+      </div>
+      <div class="hud-cell">
+        <span class="hud-label">BESUCHER</span>
+        <span class="hud-value" id="hud-visitor">1 / 6</span>
+      </div>
+      <div class="hud-cell">
+        <span class="hud-label">PUNKTE</span>
+        <span class="hud-value" id="hud-score">0</span>
+      </div>
+      <div class="hud-cell">
+        <span class="hud-label">RUF</span>
+        <span class="hud-value" id="hud-reputation">100%</span>
+      </div>
+    </div>
+
+    <div class="hud-controls">
+      <label class="control-group" for="difficulty-select">
+        <span class="control-label">MODUS</span>
+        <select id="difficulty-select" class="retro-select">
+          <option value="1">Schicht 1: Basis</option>
+          <option value="2">Schicht 2: Kombi-Prüfung</option>
+          <option value="3">Schicht 3: Sonderfälle</option>
+        </select>
+      </label>
+
+      <button type="button" id="btn-crt-toggle" class="retro-btn active" aria-pressed="true">
+        CRT: AN
+      </button>
+      <button type="button" id="btn-sound-toggle" class="retro-btn active" aria-pressed="false">
+        TON: AN
+      </button>
+      <span id="data-source-badge" class="source-badge source-local" title="Datenquelle">
+        LOKAL
+      </span>
+    </div>
+  </header>
+
+  <!-- 3-Column Papers, Please Workspace -->
+  <main class="workspace">
+    <!-- LEFT COLUMN: Schalter & Besucher-Anfrage -->
+    <section class="panel col-counter" aria-label="Schalter und Besucher-Anfrage">
+      <div class="panel-header">
+        <span class="panel-title">01 // SCHALTER-FENSTER</span>
+        <span class="visitor-tag" id="visitor-mood-badge">WARTEND</span>
+      </div>
+
+      <div class="counter-window">
+        <div class="counter-bars" aria-hidden="true"></div>
+        <div class="portrait-frame">
+          <img id="visitor-portrait" alt="Besucher-Portrait" width="128" height="128" />
+        </div>
+        <div class="visitor-id-plate">
+          <span id="visitor-name">PROBAND #001</span>
+          <span id="visitor-role" class="visitor-role">STAMMGAST</span>
+        </div>
+      </div>
+
+      <div class="speech-bubble" id="speech-bubble">
+        <div class="speech-header">ANFRAGE-PROTOKOLL:</div>
+        <p class="speech-intro" id="visitor-speech">Initialisiere Schalter...</p>
+        <ul class="criteria-list" id="request-criteria"></ul>
+      </div>
+
+      <div class="feedback-banner hidden" id="feedback-banner" role="status" aria-live="polite"></div>
+
+      <div class="counter-controls">
+        <button type="button" id="btn-reject-impossible" class="retro-btn btn-warning">
+          Anfrage ablehnen (Kein Treffer)
+        </button>
+        <button type="button" id="btn-next-visitor" class="retro-btn btn-primary" disabled>
+          Nächster Besucher ▶
+        </button>
+      </div>
+    </section>
+
+    <!-- MIDDLE COLUMN: Prüftisch, Makro-Lupe & Sortenregal -->
+    <section class="panel col-desk" aria-label="Prüftisch und Sortenregal">
+      <div class="panel-header">
+        <span class="panel-title">02 // PRÜFTISCH &amp; MAKRO-LUPE</span>
+        <span class="desk-status" id="desk-status">KEINE PROBE AUF DEM TISCH</span>
+      </div>
+
+      <div class="inspection-area">
+        <!-- Retro Macro Monitor with 2.5x Hover Zoom Loupe -->
+        <div class="macro-monitor-frame">
+          <div class="monitor-bezel-top">
+            <span>OPTIK-EINHEIT // 2.5x MAKRO</span>
+            <span class="monitor-hint">LUPE: MAUS BEWEGEN</span>
+          </div>
+          <div class="macro-viewport" id="macro-viewport">
+            <img id="macro-image" class="macro-image hidden" alt="Makro-Aufnahme der Probe" width="256" height="256" />
+            <div id="macro-placeholder" class="macro-placeholder">
+              [ PROBE AUS REGAL WÄHLEN ]
+            </div>
+            <div id="zoom-loupe" class="zoom-loupe hidden" aria-hidden="true">
+              <div class="loupe-crosshair"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab Datasheet / Labor-Akte -->
+        <article class="lab-datasheet" id="lab-datasheet">
+          <div class="datasheet-stamp-layer">
+            <div id="desk-stamp-overlay" class="stamp-overlay hidden"></div>
+          </div>
+          <div class="datasheet-header">
+            <span class="datasheet-doc-id">FORMBLATT L-420</span>
+            <span class="datasheet-title">LABOR-AKTE</span>
+          </div>
+          <div class="datasheet-body" id="datasheet-body">
+            <div class="datasheet-empty">
+              Wähle eine Sorte aus dem Sortenregal unten, um Analysewerte, Terpenprofil und Makro-Struktur zu prüfen.
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Sortenregal (Strain Shelf) -->
+      <div class="strain-shelf-panel">
+        <div class="shelf-toolbar">
+          <span class="shelf-title">SORTENREGAL (<span id="shelf-count">0</span>)</span>
+          <div class="shelf-filters">
+            <span id="active-terpene-pill" class="terpene-filter-pill hidden">
+              <span id="active-terpene-label"></span>
+              <button type="button" id="btn-clear-terpene" class="pill-close" title="Filter entfernen">×</button>
+            </span>
+            <input
+              type="search"
+              id="shelf-search"
+              class="retro-input"
+              placeholder="Sorte, Aroma, Typ filtern..."
+              aria-label="Sortenregal filtern"
+            />
+          </div>
+        </div>
+        <div class="strain-shelf" id="strain-shelf" role="listbox" aria-label="Verfügbare Sorten"></div>
+      </div>
+    </section>
+
+    <!-- RIGHT COLUMN: Stempel & StrainDex Terpen-Lexikon -->
+    <section class="panel col-reference" aria-label="Prüfstempel und StrainDex">
+      <div class="panel-header">
+        <span class="panel-title">03 // STEMPEL &amp; STRAINDEX</span>
+      </div>
+
+      <div class="stamp-tray" aria-label="Prüfstempel">
+        <button type="button" id="btn-stamp-approve" class="stamp-btn stamp-approve">
+          <span class="stamp-ink">FREIGEBEN</span>
+          <span class="stamp-sub">(PASSEND)</span>
+        </button>
+        <button type="button" id="btn-stamp-reject" class="stamp-btn stamp-reject">
+          <span class="stamp-ink">ABLEHNEN</span>
+          <span class="stamp-sub">(NICHT PASSEND)</span>
+        </button>
+      </div>
+
+      <div class="straindex-wrapper">
+        <div id="straindex-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- End-of-Shift Summary Modal -->
+  <div id="shift-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <span id="modal-title">SCHICHTABSCHLUSS // PROTOKOLL</span>
+      </div>
+      <div class="modal-body">
+        <div class="modal-grade" id="modal-grade">SCHICHT BEENDET</div>
+        <dl class="modal-stats">
+          <div class="modal-stat-row">
+            <dt>Abgeschlossene Schicht</dt>
+            <dd id="modal-shift">1</dd>
+          </div>
+          <div class="modal-stat-row">
+            <dt>Trefferquote</dt>
+            <dd id="modal-accuracy">100%</dd>
+          </div>
+          <div class="modal-stat-row">
+            <dt>Gesamtpunkte</dt>
+            <dd id="modal-score">0</dd>
+          </div>
+          <div class="modal-stat-row">
+            <dt>Labor-Ruf</dt>
+            <dd id="modal-reputation">100%</dd>
+          </div>
+        </dl>
+        <p class="modal-note" id="modal-note"></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="btn-next-shift" class="retro-btn btn-primary">
+          Nächste Schicht starten ▶
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/game.js?v=20261126"></script>
+</body>
+</html>

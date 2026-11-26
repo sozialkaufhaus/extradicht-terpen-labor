@@ -1,0 +1,5356 @@
+{
+  "updatedAt": "2026-11-26T18:49:00.791Z",
+  "source": "https://cannapreis.de/apotheke/kraut-kurier/#sortiment",
+  "totalCatalogCount": 313,
+  "strains": [
+    {
+      "id": "cp-tilray-thc-18-spotlight-porto-bb-blueberry",
+      "name": "Tilray THC 18 Spotlight Porto BB Blueberry",
+      "cultivar": "Tilray THC 18 Spotlight Porto BB Blueberry",
+      "type": "Indica",
+      "thc": 18,
+      "cbd": 0.5,
+      "pricePerGram": 2.39,
+      "terpenes": [
+        "Myrcen",
+        "Alpha-Pinen",
+        "Linalool"
+      ],
+      "aroma": "Blaubeere, süße Vanille, Kiefernnadel",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,39 €/g): Indica · THC 18 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-pheno-18-1-amg-amnesia-gold",
+      "name": "PHENO 18/1 AMG Amnesia Gold",
+      "cultivar": "Amnesia Gold",
+      "type": "Sativa",
+      "thc": 18,
+      "cbd": 0.5,
+      "pricePerGram": 2.49,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Limonen"
+      ],
+      "aroma": "Zitronenschale, Kräutertee, würzige Haze-Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,49 €/g): Sativa · THC 18 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-pheno-18-1-cpo-cookie-pebbles-og",
+      "name": "PHENO 18/1 CPO Cookie Pebbles OG",
+      "cultivar": "Cookie Pebbles OG",
+      "type": "Hybrid",
+      "thc": 18,
+      "cbd": 0.5,
+      "pricePerGram": 2.49,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,49 €/g): Hybrid · THC 18 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-pheno-18-1-wrz-wild-rntz",
+      "name": "PHENO 18/1 WRZ Wild Rntz",
+      "cultivar": "Wild Rntz",
+      "type": "Indica",
+      "thc": 18,
+      "cbd": 0.5,
+      "pricePerGram": 2.49,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrusbonbon, Lavendelblüte, cremige Beere",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,49 €/g): Indica · THC 18 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-pheno-18-1-vsl-vanilla-spice-latte",
+      "name": "PHENO 18/1 VSL Vanilla Spice Latte",
+      "cultivar": "Vanilla Spice Latte",
+      "type": "Hybrid",
+      "thc": 18,
+      "cbd": 0.5,
+      "pricePerGram": 2.49,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,49 €/g): Hybrid · THC 18 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-pheno-18-1-stk-starwalker-kush",
+      "name": "PHENO 18/1 STK Starwalker Kush",
+      "cultivar": "Starwalker Kush",
+      "type": "Hybrid",
+      "thc": 18,
+      "cbd": 0.5,
+      "pricePerGram": 2.49,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,49 €/g): Hybrid · THC 18 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-pheno-15-1-mtg-minty-gas",
+      "name": "PHENO 15/1 MTG Minty Gas",
+      "cultivar": "Minty Gas",
+      "type": "Hybrid",
+      "thc": 15,
+      "cbd": 0.5,
+      "pricePerGram": 2.49,
+      "terpenes": [
+        "Limonen",
+        "Alpha-Pinen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Kühle Minze, leichte Diesel-Note, Kiefer",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,49 €/g): Hybrid · THC 15 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-tilray-thc25-hybrid-no-4-galaxy-walker-og",
+      "name": "TILRAY THC25 Hybrid No.4 Galaxy Walker OG",
+      "cultivar": "TILRAY THC25 Hybrid No.4 Galaxy Walker OG",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 2.64,
+      "terpenes": [
+        "Humulen",
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Kräftiges Kush-Harz, Hopfen, Zitronenzeste",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,64 €/g): Hybrid · THC 25 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-tilray-thc-22-spotlight-porto-purps",
+      "name": "Tilray THC 22 Spotlight Porto Purps",
+      "cultivar": "Tilray THC 22 Spotlight Porto Purps",
+      "type": "Indica",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 2.69,
+      "terpenes": [
+        "Linalool",
+        "Myrcen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Dunkle Traube, Lavendel, waldiges Harz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,69 €/g): Indica · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-good-supply-thc22-lld-lilac-diesel",
+      "name": "Good Supply THC22 LLD Lilac Diesel",
+      "cultivar": "Good Supply THC22 LLD Lilac Diesel",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 2.69,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Terpinolen"
+      ],
+      "aroma": "Fliederblüte, Beere, herber Diesel",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,69 €/g): Hybrid · THC 22 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-tilray-thc-22-hybrid-no-2-pink-kush",
+      "name": "Tilray THC 22 Hybrid No. 2 Pink Kush",
+      "cultivar": "Tilray THC 22 Hybrid No. 2 Pink Kush",
+      "type": "Indica",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 2.69,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,69 €/g): Indica · THC 22 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-pheno-22-1-izd-inzane-diesel",
+      "name": "PHENO 22/1 IZD Inzane Diesel",
+      "cultivar": "Inzane Diesel",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 2.69,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,69 €/g): Hybrid · THC 22 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-pheno-22-1-shg-sherbet-haze-gelato",
+      "name": "PHENO 22/1 SHG Sherbet Haze Gelato",
+      "cultivar": "Sherbet Haze Gelato",
+      "type": "Sativa",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 2.69,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitronensorbet, Muskat, frische Pinie",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,69 €/g): Sativa · THC 22 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-pheno-22-1-bdt-berry-donuts",
+      "name": "PHENO 22/1 BDT Berry Donuts",
+      "cultivar": "Berry Donuts",
+      "type": "Indica",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 2.69,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,69 €/g): Indica · THC 22 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-pheno-22-1-wgt-white-gelato",
+      "name": "PHENO 22/1 WGT White Gelato",
+      "cultivar": "White Gelato",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 2.69,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,69 €/g): Hybrid · THC 22 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-hybrid-forte-ka-citral-pop",
+      "name": "Cannamedical Hybrid Forte KA Citral Pop",
+      "cultivar": "Cannamedical Hybrid Forte KA Citral Pop",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 2.96,
+      "terpenes": [
+        "Myrcen",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrone, Blutorange, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,96 €/g): Hybrid · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-zoiks-22-1-alm-alienmax",
+      "name": "ZOIKS 22/1 ALM Alienmax",
+      "cultivar": "Alienmax",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 1,
+      "pricePerGram": 2.98,
+      "terpenes": [
+        "Myrcen",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,98 €/g): Hybrid · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-zoiks-22-1-pd-platin-driver",
+      "name": "ZOIKS 22/1 PD Platin Driver",
+      "cultivar": "Platin Driver",
+      "type": "Indica",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 2.98,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,98 €/g): Indica · THC 22 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-tilray-thc-25-spotlight-porto-island-sweet-skunk",
+      "name": "Tilray THC 25 Spotlight Porto Island Sweet Skunk",
+      "cultivar": "Tilray THC 25 Spotlight Porto Island Sweet Skunk",
+      "type": "Sativa",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Myrcen"
+      ],
+      "aroma": "Süße Grapefruit, tropische Ananas, frische Minze",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Sativa · THC 25 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-tilray-thc-25-indica-no-2-master-kush",
+      "name": "Tilray THC 25 Indica No. 2 Master Kush",
+      "cultivar": "Tilray THC 25 Indica No. 2 Master Kush",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Feuchte Erde, Kiefernharz, Gewürznelke",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Indica · THC 25 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-tilray-thc-25-spotlight-porto-purps",
+      "name": "Tilray THC 25 Spotlight Porto Purps",
+      "cultivar": "Tilray THC 25 Spotlight Porto Purps",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Myrcen",
+        "Humulen",
+        "Linalool",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Dunkle Traube, Lavendel, waldiges Harz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Indica · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-cm-24-1-crm-creamy-kees-no-5",
+      "name": "Cannamedical CM 24/1 CRM Creamy Kees No.5",
+      "cultivar": "Cannamedical CM 24/1 CRM Creamy Kees No.5",
+      "type": "Hybrid",
+      "thc": 24.2,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Hybrid · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-tilray-thc25-sativa-no-4-island-sweet-skunk",
+      "name": "Tilray THC25 Sativa No.4 Island Sweet Skunk",
+      "cultivar": "Tilray THC25 Sativa No.4 Island Sweet Skunk",
+      "type": "Sativa",
+      "thc": 24.9,
+      "cbd": 1,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Terpinolen",
+        "Beta-Caryophyllen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Süße Grapefruit, tropische Ananas, frische Minze",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Sativa · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-luana-20-1-gsc-girl-scout-cookies",
+      "name": "Luana 20/1 GSC Girl Scout Cookies",
+      "cultivar": "Girl Scout Cookies",
+      "type": "Indica",
+      "thc": 20,
+      "cbd": 1,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Indica · THC 20 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-good-supply-thc25-bcr-beach-crasher",
+      "name": "Good Supply THC25 BCR Beach Crasher",
+      "cultivar": "Good Supply THC25 BCR Beach Crasher",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 1,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Indica · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-truu-ps-24-01-critical-47",
+      "name": "TRUU PS 24:01 Critical 47",
+      "cultivar": "TRUU PS 24:01 Critical 47",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Hybrid · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-aphriarx-thc25-sns-sunset-sherbet",
+      "name": "AphriaRX THC25 SNS Sunset Sherbet",
+      "cultivar": "AphriaRX THC25 SNS Sunset Sherbet",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Indica · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-redecan-thc25-kgs-king-sherb",
+      "name": "Redecan THC25 KGS King Sherb",
+      "cultivar": "Redecan THC25 KGS King Sherb",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Humulen",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Indica · THC 25 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-good-supply-thc25-nob-northern-berry",
+      "name": "Good Supply THC25 NOB Northern Berry",
+      "cultivar": "Good Supply THC25 NOB Northern Berry",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Indica · THC 25 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-tilray-thc-25-hybrid-no-2-pink-kush",
+      "name": "Tilray THC 25 Hybrid No. 2 Pink Kush",
+      "cultivar": "Tilray THC 25 Hybrid No. 2 Pink Kush",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Indica · THC 25 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-budza-28-1-rst-rainbow-sherbert-11",
+      "name": "Budza 28/1 RST Rainbow Sherbert #11",
+      "cultivar": "Rainbow Sherbert #11",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Hybrid · THC 28 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-sf-strawberry-diesel",
+      "name": "Cannamedical Indica Forte SF Strawberry Diesel",
+      "cultivar": "Cannamedical Indica Forte SF Strawberry Diesel",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Indica · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-pheno-25-1-vsl-vanilla-spice-latte",
+      "name": "PHENO 25/1 VSL Vanilla Spice Latte",
+      "cultivar": "Vanilla Spice Latte",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Hybrid · THC 25 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-pheno-25-1-wpt-white-peyto",
+      "name": "PHENO 25/1 WPT White Peyto",
+      "cultivar": "White Peyto",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Hybrid · THC 25 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-pheno-25-1-bdt-berry-donuts",
+      "name": "PHENO 25/1 BDT Berry Donuts",
+      "cultivar": "Berry Donuts",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Indica · THC 25 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-enua-27-1-ils-ca-icy-lemonade-soda",
+      "name": "Enua 27/1 ILS CA ICY Lemonade Soda",
+      "cultivar": "CA ICY Lemonade Soda",
+      "type": "Indica",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Limonen",
+        "Myrcen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrone, Blutorange, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Indica · THC 27 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-enua-30-1-ogs-ca-og-sour",
+      "name": "Enua 30/1 OGS CA OG Sour",
+      "cultivar": "CA OG Sour",
+      "type": "Hybrid",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Hybrid · THC 30 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-luana-28-1-lmo-larrys-gmo",
+      "name": "Luana 28/1 LMO Larrys GMO",
+      "cultivar": "Larrys GMO",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Indica · THC 28 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-luana-16-1-mac-miracle-alien-cookies",
+      "name": "Luana 16/1 MAC Miracle Alien Cookies",
+      "cultivar": "Miracle Alien Cookies",
+      "type": "Hybrid",
+      "thc": 16,
+      "cbd": 1,
+      "pricePerGram": 2.99,
+      "terpenes": [
+        "Limonen",
+        "Alpha-Pinen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Vanillegebäck, Zitrone, harzige Pinie",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (2,99 €/g): Hybrid · THC 16 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-luana-24-1-macz",
+      "name": "Luana 24/1 Macz",
+      "cultivar": "Macz",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 3.12,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,12 €/g): Hybrid · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-classic-dk-sky-berry-kush",
+      "name": "Cannamedical Indica Classic DK Sky Berry Kush",
+      "cultivar": "Cannamedical Indica Classic DK Sky Berry Kush",
+      "type": "Indica",
+      "thc": 20,
+      "cbd": 1,
+      "pricePerGram": 3.29,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Limonen",
+        "Humulen",
+        "Myrcen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,29 €/g): Indica · THC 20 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-redecan-thc28-ppc-purple-churro",
+      "name": "Redecan THC28 PPC Purple Churro",
+      "cultivar": "Redecan THC28 PPC Purple Churro",
+      "type": "Sativa",
+      "thc": 28,
+      "cbd": 1,
+      "pricePerGram": 3.29,
+      "terpenes": [
+        "Limonen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,29 €/g): Sativa · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-noc-as-22-arg-amnesia-kush-x-sherbet-shocker",
+      "name": "NOC AS 22 ARG Amnesia kush x Sherbet Shocker",
+      "cultivar": "NOC AS 22 ARG Amnesia kush x Sherbet Shocker",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 3.29,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Limonen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,29 €/g): Hybrid · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-good-supply-thc28-pps-purps",
+      "name": "Good Supply THC28 PPS Purps",
+      "cultivar": "Good Supply THC28 PPS Purps",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 3.29,
+      "terpenes": [
+        "Linalool",
+        "Myrcen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Dunkle Traube, Lavendel, waldiges Harz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,29 €/g): Indica · THC 28 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-good-supply-thc28-nob-northern-berry",
+      "name": "Good Supply THC28 NOB Northern Berry",
+      "cultivar": "Good Supply THC28 NOB Northern Berry",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 3.29,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,29 €/g): Indica · THC 28 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-redecan-thc28-trm-triangle-mints",
+      "name": "Redecan THC28 TRM Triangle Mints",
+      "cultivar": "Redecan THC28 TRM Triangle Mints",
+      "type": "Sativa",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 3.29,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,29 €/g): Sativa · THC 28 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-tilray-craft-thc22-ppv-platinum-pave-34",
+      "name": "Tilray Craft THC22 PPV Platinum Pave 34",
+      "cultivar": "Tilray Craft THC22 PPV Platinum Pave 34",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 3.39,
+      "terpenes": [
+        "Linalool",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,39 €/g): Hybrid · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-20-1-cdg-ca-crispy-doughnut",
+      "name": "enua 20/1 CDG CA Crispy Doughnut",
+      "cultivar": "CA Crispy Doughnut",
+      "type": "Indica",
+      "thc": 20,
+      "cbd": 0.5,
+      "pricePerGram": 3.4,
+      "terpenes": [
+        "Humulen",
+        "Alpha-Pinen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,40 €/g): Indica · THC 20 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-luana-20-1-mochi",
+      "name": "Luana 20/1 Mochi",
+      "cultivar": "Mochi",
+      "type": "Indica",
+      "thc": 20,
+      "cbd": 0.5,
+      "pricePerGram": 3.45,
+      "terpenes": [
+        "Limonen",
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,45 €/g): Indica · THC 20 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-nice-25-1-sce-space-center",
+      "name": "NICE 25/1 SCE Space Center",
+      "cultivar": "Space Center",
+      "type": "Sativa",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 3.45,
+      "terpenes": [
+        "Limonen",
+        "Humulen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,45 €/g): Sativa · THC 25 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-au-lkc",
+      "name": "Cannamedical Indica Forte AU LKC",
+      "cultivar": "Cannamedical Indica Forte AU LKC",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 3.47,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,47 €/g): Indica · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-cm-24-1-og-kush",
+      "name": "Cannamedical CM 24/1 OG Kush",
+      "cultivar": "Cannamedical CM 24/1 OG Kush",
+      "type": "Hybrid",
+      "thc": 23.4,
+      "cbd": 0.5,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Hybrid · THC 23 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-madrecan-18-1-gdy-minis-granddaddy-og",
+      "name": "madrecan 18/1  GDY Minis Granddaddy OG",
+      "cultivar": "Minis Granddaddy OG",
+      "type": "Indica",
+      "thc": 18,
+      "cbd": 0.5,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Alpha-Pinen",
+        "Limonen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Indica · THC 18 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-tilray-craft-cannabisbl-ten-thc25-ppv-platinum-pave",
+      "name": "Tilray Craft Cannabisblüten THC25 PPV Platinum Pave",
+      "cultivar": "Tilray Craft Cannabisblüten THC25 PPV Platinum Pave",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 1,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Hybrid · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-forte-es",
+      "name": "Cannamedical Sativa Forte ES",
+      "cultivar": "Cannamedical Sativa Forte ES",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 1,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Myrcen",
+        "Alpha-Pinen",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Sativa · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-tilray-craft-cannabisbl-ten-thc25-ctb-cactus-breath",
+      "name": "Tilray Craft Cannabisblüten THC25 CTB Cactus Breath",
+      "cultivar": "Tilray Craft Cannabisblüten THC25 CTB Cactus Breath",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 1,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Myrcen",
+        "Ocimen",
+        "Terpinolen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Hybrid · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-redecan-thc30-brz-biscuit-rntz",
+      "name": "Redecan THC30 BRZ Biscuit RNTZ",
+      "cultivar": "Redecan THC30 BRZ Biscuit RNTZ",
+      "type": "Hybrid",
+      "thc": 30,
+      "cbd": 1,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Linalool",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Hybrid · THC 30 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-good-supply-thc30-ppc-purple-churro",
+      "name": "Good Supply THC30 PPC Purple Churro",
+      "cultivar": "Good Supply THC30 PPC Purple Churro",
+      "type": "Indica",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Indica · THC 30 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-hidealz-24-1-ms-cac-cake-crasher-smalls",
+      "name": "HiDealz 24/1 MS CAC Cake Crasher smalls",
+      "cultivar": "CAC Cake Crasher smalls",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Hybrid · THC 24 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-luana-28-1-mph-mega-platinum-haze",
+      "name": "Luana 28/1 MPH Mega Platinum Haze",
+      "cultivar": "Mega Platinum Haze",
+      "type": "Sativa",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Sativa · THC 28 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-luana-24-1-amz-animazing",
+      "name": "Luana 24/1 AMZ Animazing",
+      "cultivar": "Animazing",
+      "type": "Sativa",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Sativa · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-luana-24-1-dmd-diamond-noir",
+      "name": "Luana 24/1 DMD Diamond Noir",
+      "cultivar": "Diamond Noir",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Indica · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-sf-royal-berry",
+      "name": "Cannamedical Indica Forte SF Royal Berry",
+      "cultivar": "Cannamedical Indica Forte SF Royal Berry",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Indica · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-luana-20-1-pck-pineapple-cake",
+      "name": "Luana 20/1 PCK Pineapple Cake",
+      "cultivar": "Pineapple Cake",
+      "type": "Indica",
+      "thc": 20,
+      "cbd": 0.5,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Indica · THC 20 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-luana-20-1-mob-mango-sherb",
+      "name": "Luana 20/1 MOB Mango Sherb",
+      "cultivar": "Mango Sherb",
+      "type": "Indica",
+      "thc": 20,
+      "cbd": 0.5,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Indica · THC 20 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-luana-20-1-gms-gmo-mints",
+      "name": "Luana 20/1 GMS GMO Mints",
+      "cultivar": "GMO Mints",
+      "type": "Indica",
+      "thc": 20,
+      "cbd": 0.5,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Indica · THC 20 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-fast-leaf-24-1-lpc-london-pound-cake",
+      "name": "Fast Leaf 24/1 LPC London Pound Cake",
+      "cultivar": "Fast Leaf 24/1 LPC London Pound Cake",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 3.49,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,49 €/g): Hybrid · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-dk-sky-berry-kush",
+      "name": "Cannamedical Indica Forte DK Sky Berry Kush",
+      "cultivar": "Cannamedical Indica Forte DK Sky Berry Kush",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 3.55,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,55 €/g): Indica · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-enua-30-1-cmk-ca-chemango-kush",
+      "name": "Enua 30/1 CMK CA Chemango Kush",
+      "cultivar": "CA Chemango Kush",
+      "type": "Indica",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 3.62,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,62 €/g): Indica · THC 30 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-good-supply-thc28-trm-triangle-mints",
+      "name": "Good Supply THC28 TRM Triangle Mints",
+      "cultivar": "Good Supply THC28 TRM Triangle Mints",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 1,
+      "pricePerGram": 3.69,
+      "terpenes": [
+        "Myrcen",
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Terpinolen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,69 €/g): Hybrid · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-22-1-db-ca-pink-kush",
+      "name": "enua 22/1 DB CA Pink Kush",
+      "cultivar": "CA Pink Kush",
+      "type": "Indica",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 3.75,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Limonen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,75 €/g): Indica · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-usr-ca-ultra-sour",
+      "name": "enua 25/1 USR CA Ultra Sour",
+      "cultivar": "CA Ultra Sour",
+      "type": "Sativa",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 3.81,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Limonen",
+        "Terpinolen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,81 €/g): Sativa · THC 25 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-zoiks-18-1-mer-meringue",
+      "name": "ZOIKS 18/1 MER Meringue",
+      "cultivar": "Meringue",
+      "type": "Sativa",
+      "thc": 18,
+      "cbd": 0.5,
+      "pricePerGram": 3.87,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,87 €/g): Sativa · THC 18 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-tilray-craft-cannabisbl-ten-thc28-ppv-platinum-pave",
+      "name": "Tilray Craft Cannabisblüten THC28 PPV Platinum Pave",
+      "cultivar": "Tilray Craft Cannabisblüten THC28 PPV Platinum Pave",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 3.89,
+      "terpenes": [
+        "Linalool",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,89 €/g): Hybrid · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-nice-17-1-frz-froze",
+      "name": "NICE 17/1 FRZ Froze",
+      "cultivar": "Froze",
+      "type": "Indica",
+      "thc": 17,
+      "cbd": 1,
+      "pricePerGram": 3.89,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,89 €/g): Indica · THC 17 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-nice-18-1-ser-seriotica",
+      "name": "NICE 18/1 SER Seriotica",
+      "cultivar": "Seriotica",
+      "type": "Hybrid",
+      "thc": 18,
+      "cbd": 1,
+      "pricePerGram": 3.89,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,89 €/g): Hybrid · THC 18 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-22-1-abg-ca-sweets",
+      "name": "enua 22/1 ABG CA Sweets",
+      "cultivar": "CA Sweets",
+      "type": "Sativa",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 3.9,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,90 €/g): Sativa · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-nice-20-1-apl-apple-fritter-x-oreoz",
+      "name": "NICE 20/1 APL Apple Fritter x Oreoz",
+      "cultivar": "Apple Fritter x Oreoz",
+      "type": "Indica",
+      "thc": 20,
+      "cbd": 1,
+      "pricePerGram": 3.9,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,90 €/g): Indica · THC 20 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-zoiks-26-1-sr-space-rider",
+      "name": "ZOIKS 26/1 SR Space Rider",
+      "cultivar": "Space Rider",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 1,
+      "pricePerGram": 3.96,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,96 €/g): Indica · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-22-1-mos-mo-s-sunset",
+      "name": "avaay 22/1 MOS Mo’s Sunset",
+      "cultivar": "Mo’s Sunset",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 1,
+      "pricePerGram": 3.96,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool",
+        "Limonen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,96 €/g): Hybrid · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-luana-electric-28-1-bashengo",
+      "name": "Luana Electric 28/1 Bashengo",
+      "cultivar": "Luana Electric 28/1 Bashengo",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 1,
+      "pricePerGram": 3.97,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,97 €/g): Indica · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-21-1-bkr-black-krush",
+      "name": "avaay 21/1 BKR Black Krush",
+      "cultivar": "Black Krush",
+      "type": "Indica",
+      "thc": 23,
+      "cbd": 0.5,
+      "pricePerGram": 3.98,
+      "terpenes": [
+        "Linalool",
+        "Beta-Caryophyllen",
+        "Humulen",
+        "Terpinolen",
+        "Myrcen",
+        "Alpha-Pinen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,98 €/g): Indica · THC 23 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-luana-24-1-sundae",
+      "name": "Luana 24/1 Sundae",
+      "cultivar": "Sundae",
+      "type": "Sativa",
+      "thc": 24.8,
+      "cbd": 1,
+      "pricePerGram": 3.98,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,98 €/g): Sativa · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-22-1-sb-sunset-berries",
+      "name": "avaay 22/1 SB Sunset Berries",
+      "cultivar": "Sunset Berries",
+      "type": "Sativa",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 3.98,
+      "terpenes": [
+        "Limonen",
+        "Humulen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,98 €/g): Sativa · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-jfg-ca-jet-fuel-gelato",
+      "name": "enua 25/1 JFG CA Jet Fuel Gelato",
+      "cultivar": "CA Jet Fuel Gelato",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Limonen",
+        "Humulen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Hybrid · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-classic-20-1-zaf-dank-wafers",
+      "name": "Cannamedical Indica Classic 20/1 ZAF Dank Wafers",
+      "cultivar": "Cannamedical Indica Classic 20/1 ZAF Dank Wafers",
+      "type": "Hybrid",
+      "thc": 20,
+      "cbd": 0.5,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Hybrid · THC 20 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-zoiks-22-1-sr-space-rider",
+      "name": "ZOIKS 22/1 SR Space Rider",
+      "cultivar": "Space Rider",
+      "type": "Indica",
+      "thc": 22,
+      "cbd": 1,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Indica · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-sm-sunset-serenity",
+      "name": "Cannamedical Indica Forte SM Sunset Serenity",
+      "cultivar": "Cannamedical Indica Forte SM Sunset Serenity",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Indica · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-luana-20-1-starhaze-og",
+      "name": "Luana 20/1 Starhaze OG",
+      "cultivar": "Starhaze OG",
+      "type": "Hybrid",
+      "thc": 20,
+      "cbd": 1,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Hybrid · THC 20 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-zoiks-18-1-azz-azzai",
+      "name": "ZOIKS 18/1 AZZ Azzai",
+      "cultivar": "Azzai",
+      "type": "Hybrid",
+      "thc": 18,
+      "cbd": 1,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Linalool",
+        "Limonen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Hybrid · THC 18 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-e85-g13-ultra",
+      "name": "enua 25/1 E85 G13 Ultra",
+      "cultivar": "E85 G13 Ultra",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Hybrid · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-slouu-22-1-ps3-ca-sbs-sugar-berry-sorbet",
+      "name": "Slouu 22/1 PS3 CA SBS Sugar Berry Sorbet",
+      "cultivar": "PS3 CA SBS Sugar Berry Sorbet",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 1,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Linalool",
+        "Limonen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Hybrid · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-slouu-22-1-ps3-ca-gcb-god-cherry-bud",
+      "name": "Slouu 22/1 PS3 CA GCB God Cherry Bud",
+      "cultivar": "PS3 CA GCB God Cherry Bud",
+      "type": "Indica",
+      "thc": 22,
+      "cbd": 1,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Indica · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-slouu-22-1-ps3-ca-ogk-og-kush",
+      "name": "Slouu 22/1 PS3 CA OGK OG Kush",
+      "cultivar": "PS3 CA OGK OG Kush",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Hybrid · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-avaay-signature-23-1-arc-apple-rock-candy",
+      "name": "avaay SIGNATURE 23/1 ARC Apple Rock Candy",
+      "cultivar": "avaay SIGNATURE 23/1 ARC Apple Rock Candy",
+      "type": "Indica",
+      "thc": 23,
+      "cbd": 1,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Linalool",
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Alpha-Pinen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Indica · THC 23 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-zoiks-22-1-azz-azzai",
+      "name": "ZOIKS 22/1 AZZ Azzai",
+      "cultivar": "Azzai",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Hybrid · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-medical-saints-18-1-hub-huckleberry",
+      "name": "Medical Saints 18/1 HUB Huckleberry",
+      "cultivar": "Medical Saints 18/1 HUB Huckleberry",
+      "type": "Sativa",
+      "thc": 18,
+      "cbd": 1,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Sativa · THC 18 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-luana-24-1-gsc-girl-scout-cookies",
+      "name": "Luana 24/1 GSC Girl Scout Cookies",
+      "cultivar": "Girl Scout Cookies",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Indica · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-187-cannabisflower-rs11-thc-25-rainbow-sherbert-11",
+      "name": "187 Cannabisflower RS11 THC 25 Rainbow Sherbert #11",
+      "cultivar": "187 Cannabisflower RS11 THC 25 Rainbow Sherbert #11",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 1,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Linalool",
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Indica · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-luana-28-1-gcg-god-cherry-gusher",
+      "name": "Luana 28/1 GCG God Cherry Gusher",
+      "cultivar": "God Cherry Gusher",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Hybrid · THC 28 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-wieze-bcm-28-1-black-cherry-mint",
+      "name": "WIEZE BCM 28/1 Black Cherry Mint",
+      "cultivar": "WIEZE BCM 28/1 Black Cherry Mint",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Hybrid · THC 28 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-dk-blue-cheese",
+      "name": "Cannamedical Indica Forte DK Blue Cheese",
+      "cultivar": "Cannamedical Indica Forte DK Blue Cheese",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Indica · THC 24 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-slouu-20-1-crl-ca-crumbled-lime",
+      "name": "Slouu 20/1 CRL CA Crumbled Lime",
+      "cultivar": "CA Crumbled Lime",
+      "type": "Hybrid",
+      "thc": 20,
+      "cbd": 1,
+      "pricePerGram": 3.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (3,99 €/g): Hybrid · THC 20 % · Preis von vor 61 Tagen"
+    },
+    {
+      "id": "cp-luana-20-1-tropicana-cookies",
+      "name": "Luana 20/1 Tropicana Cookies",
+      "cultivar": "Tropicana Cookies",
+      "type": "Hybrid",
+      "thc": 20,
+      "cbd": 1,
+      "pricePerGram": 4.05,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,05 €/g): Hybrid · THC 20 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-zoiks-26-1-tg-tangrini",
+      "name": "ZOIKS 26/1 TG Tangrini",
+      "cultivar": "Tangrini",
+      "type": "Sativa",
+      "thc": 26,
+      "cbd": 1,
+      "pricePerGram": 4.07,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,07 €/g): Sativa · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-hybrid-classic-dk-ghost-train-haze",
+      "name": "Cannamedical Hybrid classic DK Ghost Train Haze",
+      "cultivar": "Cannamedical Hybrid classic DK Ghost Train Haze",
+      "type": "Sativa",
+      "thc": 20.6,
+      "cbd": 0.5,
+      "pricePerGram": 4.13,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,13 €/g): Sativa · THC 21 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-hybrid-forte-dk-22-1-ghost-train-haze",
+      "name": "Cannamedical Hybrid Forte DK 22/1 Ghost Train Haze",
+      "cultivar": "Cannamedical Hybrid Forte DK 22/1 Ghost Train Haze",
+      "type": "Sativa",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 4.19,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,19 €/g): Sativa · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-medical-saints-24-1-hub-huckleberry",
+      "name": "Medical Saints 24/1 HUB Huckleberry",
+      "cultivar": "Medical Saints 24/1 HUB Huckleberry",
+      "type": "Sativa",
+      "thc": 24,
+      "cbd": 1,
+      "pricePerGram": 4.2,
+      "terpenes": [
+        "Limonen",
+        "Humulen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,20 €/g): Sativa · THC 24 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-zoiks-22-1-bbh-bluebanger-haze",
+      "name": "ZOIKS 22/1 BBH Bluebanger Haze",
+      "cultivar": "Bluebanger Haze",
+      "type": "Sativa",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 4.2,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,20 €/g): Sativa · THC 22 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-zoiks-22-1-moc-mochellow",
+      "name": "ZOIKS 22/1 MOC Mochellow",
+      "cultivar": "Mochellow",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 4.25,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,25 €/g): Hybrid · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-nice-26-1-cha-capri-haze",
+      "name": "NICE 26/1 CHA Capri Haze",
+      "cultivar": "Capri Haze",
+      "type": "Sativa",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 4.25,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,25 €/g): Sativa · THC 26 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-sm-pineapple-express",
+      "name": "Cannamedical Indica Forte SM Pineapple Express",
+      "cultivar": "Cannamedical Indica Forte SM Pineapple Express",
+      "type": "Sativa",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 4.29,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,29 €/g): Sativa · THC 24 % · Preis von vor 67 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-cm-32-1-ebk-8-ball-kush",
+      "name": "Cannamedical CM 32/1 EBK 8 Ball Kush",
+      "cultivar": "Cannamedical CM 32/1 EBK 8 Ball Kush",
+      "type": "Hybrid",
+      "thc": 32,
+      "cbd": 0.5,
+      "pricePerGram": 4.3,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,30 €/g): Hybrid · THC 32 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-hybrid-forte-ka-gelato-lemon",
+      "name": "Cannamedical Hybrid Forte KA Gelato Lemon",
+      "cultivar": "Cannamedical Hybrid Forte KA Gelato Lemon",
+      "type": "Hybrid",
+      "thc": 21,
+      "cbd": 0.5,
+      "pricePerGram": 4.34,
+      "terpenes": [
+        "Limonen",
+        "Myrcen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrone, Blutorange, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,34 €/g): Hybrid · THC 21 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-apollo-25-1-bft-blue-monkey",
+      "name": "Apollo 25/1 BFT Blue Monkey",
+      "cultivar": "Blue Monkey",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 4.38,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Humulen",
+        "Limonen",
+        "Linalool"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,38 €/g): Hybrid · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-classic-zaf-black-cherry-punch",
+      "name": "Cannamedical Indica classic ZAF Black Cherry Punch",
+      "cultivar": "Cannamedical Indica classic ZAF Black Cherry Punch",
+      "type": "Indica",
+      "thc": 21,
+      "cbd": 0.5,
+      "pricePerGram": 4.39,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,39 €/g): Indica · THC 21 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-zoiks-26-1-ukcc-uk-cheddar-cheese",
+      "name": "ZOIKS 26/1 UKCC UK Cheddar Cheese",
+      "cultivar": "UK Cheddar Cheese",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 4.4,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,40 €/g): Indica · THC 26 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-bc-sweet-sunset",
+      "name": "Cannamedical Indica Forte BC Sweet Sunset",
+      "cultivar": "Cannamedical Indica Forte BC Sweet Sunset",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 4.41,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,41 €/g): Indica · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-zoiks-26-1-mn-moonlight-nectar",
+      "name": "ZOIKS 26/1 MN Moonlight Nectar",
+      "cultivar": "Moonlight Nectar",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 4.43,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,43 €/g): Indica · THC 26 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-hybrid-ultra-ka-cosmic-mac",
+      "name": "Cannamedical Hybrid Ultra KA Cosmic Mac",
+      "cultivar": "Cannamedical Hybrid Ultra KA Cosmic Mac",
+      "type": "Hybrid",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 4.46,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,46 €/g): Hybrid · THC 27 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-zoiks-22-1-sld-sun-lemon-diesel",
+      "name": "Zoiks 22/1 SLD Sun Lemon Diesel",
+      "cultivar": "Sun Lemon Diesel",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 4.47,
+      "terpenes": [
+        "Limonen",
+        "Myrcen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrone, Blutorange, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,47 €/g): Hybrid · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-luana-24-1-pine-solpina-magic",
+      "name": "Luana 24/1 Pine Solpina Magic",
+      "cultivar": "Pine Solpina Magic",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 1,
+      "pricePerGram": 4.49,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,49 €/g): Indica · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-luana-24-1-ape-sour-ape",
+      "name": "Luana 24/1 APE Sour Ape",
+      "cultivar": "Sour Ape",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 1,
+      "pricePerGram": 4.49,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,49 €/g): Hybrid · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-classic-au-la-kush-cake",
+      "name": "Cannamedical Indica Classic AU LA Kush Cake",
+      "cultivar": "Cannamedical Indica Classic AU LA Kush Cake",
+      "type": "Indica",
+      "thc": 20,
+      "cbd": 0.5,
+      "pricePerGram": 4.49,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,49 €/g): Indica · THC 20 % · Preis von vor 51 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-classic-au-london-pound-cake",
+      "name": "Cannamedical Indica classic AU London Pound Cake",
+      "cultivar": "Cannamedical Indica classic AU London Pound Cake",
+      "type": "Indica",
+      "thc": 20,
+      "cbd": 0.5,
+      "pricePerGram": 4.49,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Limonen",
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,49 €/g): Indica · THC 20 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-forte-sa-jack-herer",
+      "name": "Cannamedical Sativa Forte SA Jack Herer",
+      "cultivar": "Cannamedical Sativa Forte SA Jack Herer",
+      "type": "Sativa",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 4.49,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,49 €/g): Sativa · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-zoiks-22-1-bb-ben-amp-berries",
+      "name": "ZOIKS 22/1 BB Ben &amp; Berries",
+      "cultivar": "Ben &amp; Berries",
+      "type": "Sativa",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 4.5,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,50 €/g): Sativa · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-zoiks-22-1-sf-sourflare",
+      "name": "ZOIKS 22/1 SF Sourflare",
+      "cultivar": "Sourflare",
+      "type": "Sativa",
+      "thc": 22,
+      "cbd": 1,
+      "pricePerGram": 4.5,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,50 €/g): Sativa · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-nice-30-1-hbr-hash-burger",
+      "name": "NICE 30/1 HBR Hash Burger",
+      "cultivar": "Hash Burger",
+      "type": "Indica",
+      "thc": 30,
+      "cbd": 1,
+      "pricePerGram": 4.5,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Humulen",
+        "Myrcen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,50 €/g): Indica · THC 30 % · Preis von vor 66 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-bc-tangerine-boost",
+      "name": "Cannamedical Indica Forte BC Tangerine Boost",
+      "cultivar": "Cannamedical Indica Forte BC Tangerine Boost",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 4.58,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,58 €/g): Indica · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-luana-24-1-delight-carnez-citric",
+      "name": "Luana 24/1 Delight Carnez Citric",
+      "cultivar": "Delight Carnez Citric",
+      "type": "Sativa",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 4.58,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,58 €/g): Sativa · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-mb-ca-mega-breath",
+      "name": "enua 25/1 MB CA Mega Breath",
+      "cultivar": "CA Mega Breath",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 4.6,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,60 €/g): Hybrid · THC 25 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-cm-32-1-srk-sour-kush",
+      "name": "Cannamedical CM 32/1 SRK Sour Kush",
+      "cultivar": "Cannamedical CM 32/1 SRK Sour Kush",
+      "type": "Hybrid",
+      "thc": 32,
+      "cbd": 0.5,
+      "pricePerGram": 4.63,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,63 €/g): Hybrid · THC 32 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-bathera-20-1-pmm-permanent-midnight",
+      "name": "Bathera 20/1 PMM Permanent Midnight",
+      "cultivar": "Permanent Midnight",
+      "type": "Hybrid",
+      "thc": 20,
+      "cbd": 0.5,
+      "pricePerGram": 4.65,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,65 €/g): Hybrid · THC 20 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-nice-28-1-gsc-girl-scout-cookies",
+      "name": "NICE 28/1 GSC Girl Scout Cookies",
+      "cultivar": "Girl Scout Cookies",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 4.7,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,70 €/g): Hybrid · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-bc-banana-cream-cake",
+      "name": "Cannamedical Indica Forte BC Banana Cream Cake",
+      "cultivar": "Cannamedical Indica Forte BC Banana Cream Cake",
+      "type": "Hybrid",
+      "thc": 24.7,
+      "cbd": 0.5,
+      "pricePerGram": 4.72,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,72 €/g): Hybrid · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-luana-32-1-cm-cherry-mints",
+      "name": "Luana 32/1 CM Cherry Mints",
+      "cultivar": "Cherry Mints",
+      "type": "Hybrid",
+      "thc": 32,
+      "cbd": 0.5,
+      "pricePerGram": 4.75,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,75 €/g): Hybrid · THC 32 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-zoiks-33-1-lkv2-lime-kush-2-0",
+      "name": "ZOIKS 33/1 LKV2 Lime Kush 2.0",
+      "cultivar": "LKV2 Lime Kush 2.0",
+      "type": "Sativa",
+      "thc": 33,
+      "cbd": 0.5,
+      "pricePerGram": 4.76,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,76 €/g): Sativa · THC 33 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-nice-30-1-ozk-ozark",
+      "name": "NICE 30/1 OZK Ozark",
+      "cultivar": "Ozark",
+      "type": "Sativa",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 4.8,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,80 €/g): Sativa · THC 30 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-luana-kush-28-1-hippie-kush",
+      "name": "Luana Kush 28/1 Hippie Kush",
+      "cultivar": "Luana Kush 28/1 Hippie Kush",
+      "type": "Sativa",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 4.8,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,80 €/g): Sativa · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-11r-ca-white-widow-cheese",
+      "name": "enua 25/1 11R CA White Widow Cheese",
+      "cultivar": "11R CA White Widow Cheese",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 4.9,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,90 €/g): Hybrid · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-bt-ca-black-truffel",
+      "name": "enua 25/1 BT CA Black Truffel",
+      "cultivar": "CA Black Truffel",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 1,
+      "pricePerGram": 4.9,
+      "terpenes": [
+        "Myrcen",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,90 €/g): Hybrid · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-nice-25-1-lp-lotus-punch",
+      "name": "NICE 25/1 LP Lotus Punch",
+      "cultivar": "Lotus Punch",
+      "type": "Sativa",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 4.95,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,95 €/g): Sativa · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-ultra-es-papaya-boom",
+      "name": "Cannamedical Indica ultra ES Papaya Boom",
+      "cultivar": "Cannamedical Indica ultra ES Papaya Boom",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 4.95,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,95 €/g): Hybrid · THC 28 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-bedrocan-forte-25-1-afina",
+      "name": "Bedrocan Forte 25/1 Afina",
+      "cultivar": "Bedrocan Forte 25/1 Afina",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 1,
+      "pricePerGram": 4.98,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,98 €/g): Hybrid · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-avaay-26-1-mco-mac-s-cookies",
+      "name": "avaay 26/1 MCO Mac’s Cookies",
+      "cultivar": "Mac’s Cookies",
+      "type": "Hybrid",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 4.98,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,98 €/g): Hybrid · THC 26 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-ma-lly-legendary-larry",
+      "name": "Cannamedical Indica forte MA LLY Legendary Larry",
+      "cultivar": "Cannamedical Indica forte MA LLY Legendary Larry",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Indica · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-buuo-26-1-gp-gastro-pop",
+      "name": "Buuo 26/1 GP Gastro Pop",
+      "cultivar": "Gastro Pop",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 1,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Indica · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-cm-23-1-mc-mandarine-cookies",
+      "name": "Cannamedical CM 23/1 MC Mandarine Cookies",
+      "cultivar": "Cannamedical CM 23/1 MC Mandarine Cookies",
+      "type": "Sativa",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Sativa · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-hybrid-forte-sa-blunicorn",
+      "name": "Cannamedical Hybrid Forte SA Blunicorn",
+      "cultivar": "Cannamedical Hybrid Forte SA Blunicorn",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Hybrid · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-zoiks-22-1-lk-og-lime-kush",
+      "name": "ZOIKS 22/1 LK OG Lime Kush",
+      "cultivar": "OG Lime Kush",
+      "type": "Sativa",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Sativa · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-30-1-cdc-ca-chemdawg-cookies",
+      "name": "enua 30/1 CDC CA Chemdawg Cookies",
+      "cultivar": "CA Chemdawg Cookies",
+      "type": "Indica",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Indica · THC 30 % · Preis von vor 51 Tagen"
+    },
+    {
+      "id": "cp-luana-28-1-durban-poison",
+      "name": "Luana 28/1 Durban Poison",
+      "cultivar": "Durban Poison",
+      "type": "Sativa",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Sativa · THC 28 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-weeco-peridot-25-1-slightly-stoopid-fruits",
+      "name": "WEECO Peridot 25/1 Slightly Stoopid Fruits",
+      "cultivar": "WEECO Peridot 25/1 Slightly Stoopid Fruits",
+      "type": "Sativa",
+      "thc": 25,
+      "cbd": 1,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Sativa · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-materia-ffc-25-1-frosted-fruit-cake",
+      "name": "Materia FFC 25/1 Frosted Fruit Cake",
+      "cultivar": "Materia FFC 25/1 Frosted Fruit Cake",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 1,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Indica · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-luana-27-1-donny-b-bunatic",
+      "name": "Luana 27/1 Donny B Bunatic",
+      "cultivar": "Donny B Bunatic",
+      "type": "Indica",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Indica · THC 27 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-mgf-aandb-25-1-grapple-pie",
+      "name": "MGF AandB 25/1 Grapple Pie",
+      "cultivar": "MGF AandB 25/1 Grapple Pie",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Hybrid · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-zoiks-31-1-mn-moonlight-nectar",
+      "name": "ZOIKS 31/1 MN Moonlight Nectar",
+      "cultivar": "Moonlight Nectar",
+      "type": "Indica",
+      "thc": 31,
+      "cbd": 0.5,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Limonen",
+        "Myrcen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Indica · THC 31 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-zoiks-31-1-sr-space-rider",
+      "name": "ZOIKS 31/1 SR Space Rider",
+      "cultivar": "Space Rider",
+      "type": "Indica",
+      "thc": 31,
+      "cbd": 0.5,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Indica · THC 31 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-bc-bubblegum-kush-mintz",
+      "name": "Cannamedical Indica Forte BC Bubblegum Kush Mintz",
+      "cultivar": "Cannamedical Indica Forte BC Bubblegum Kush Mintz",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 4.99,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (4,99 €/g): Hybrid · THC 22 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-forte-nm-gelato-dream",
+      "name": "Cannamedical Sativa forte NM Gelato Dream",
+      "cultivar": "Cannamedical Sativa forte NM Gelato Dream",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 5.2,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,20 €/g): Hybrid · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-luana-28-1-pine-solpina-magic",
+      "name": "Luana 28/1 Pine Solpina Magic",
+      "cultivar": "Pine Solpina Magic",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 5.25,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,25 €/g): Indica · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-cm-28-1-bry-strawberry-og",
+      "name": "Cannamedical CM 28/1 BRY Strawberry OG",
+      "cultivar": "Cannamedical CM 28/1 BRY Strawberry OG",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 1,
+      "pricePerGram": 5.28,
+      "terpenes": [
+        "Humulen",
+        "Limonen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,28 €/g): Hybrid · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-22-1-eg-ca-electric-grapefruit",
+      "name": "enua 22/1 EG CA Electric Grapefruit",
+      "cultivar": "CA Electric Grapefruit",
+      "type": "Sativa",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 5.35,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,35 €/g): Sativa · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-hybrid-ultra-bc-lemon-cookies",
+      "name": "Cannamedical Hybrid Ultra BC Lemon Cookies",
+      "cultivar": "Cannamedical Hybrid Ultra BC Lemon Cookies",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 5.35,
+      "terpenes": [
+        "Limonen",
+        "Myrcen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrone, Blutorange, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,35 €/g): Hybrid · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-cm-24-1-bry-strawberry-og",
+      "name": "Cannamedical CM 24/1 BRY Strawberry OG",
+      "cultivar": "Cannamedical CM 24/1 BRY Strawberry OG",
+      "type": "Hybrid",
+      "thc": 24.7,
+      "cbd": 0.5,
+      "pricePerGram": 5.39,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,39 €/g): Hybrid · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-classic-sa-jack-herer",
+      "name": "Cannamedical Sativa Classic SA Jack Herer",
+      "cultivar": "Cannamedical Sativa Classic SA Jack Herer",
+      "type": "Sativa",
+      "thc": 20,
+      "cbd": 1,
+      "pricePerGram": 5.42,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Alpha-Pinen",
+        "Terpinolen",
+        "Humulen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,42 €/g): Sativa · THC 20 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-22-1-jfg-ca-jet-fuel-gelato",
+      "name": "enua 22/1 JFG CA Jet Fuel Gelato",
+      "cultivar": "CA Jet Fuel Gelato",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 5.45,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,45 €/g): Hybrid · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-22-1-ps3-bcp-ca-black-cherry-punch",
+      "name": "enua 22/1 PS3 BCP CA Black Cherry Punch",
+      "cultivar": "PS3 BCP CA Black Cherry Punch",
+      "type": "Indica",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 5.45,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,45 €/g): Indica · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-aleph-silver-23-1-purple-mac",
+      "name": "aleph silver 23/1 Purple Mac",
+      "cultivar": "aleph silver 23/1 Purple Mac",
+      "type": "Hybrid",
+      "thc": 23,
+      "cbd": 1,
+      "pricePerGram": 5.49,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,49 €/g): Hybrid · THC 23 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-amici-24-1-bh-blueberry-headband",
+      "name": "Amici 24/1 BH Blueberry Headband",
+      "cultivar": "Blueberry Headband",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 1,
+      "pricePerGram": 5.49,
+      "terpenes": [
+        "Limonen",
+        "Myrcen",
+        "Terpinolen"
+      ],
+      "aroma": "Blaubeere, süße Vanille, Kiefernnadel",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,49 €/g): Indica · THC 24 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-nice-32-1-ms-munson",
+      "name": "NICE 32/1 MS Munson",
+      "cultivar": "Munson",
+      "type": "Indica",
+      "thc": 32,
+      "cbd": 0.5,
+      "pricePerGram": 5.49,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,49 €/g): Indica · THC 32 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-30-1-am14-ca-sbg-strawberry-bubble-gum",
+      "name": "enua 30/1 AM14 CA SBG Strawberry Bubble Gum",
+      "cultivar": "AM14 CA SBG Strawberry Bubble Gum",
+      "type": "Hybrid",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 5.49,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,49 €/g): Hybrid · THC 30 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-zoiks-26-1-lk-og-lime-kush",
+      "name": "ZOIKS 26/1 LK OG Lime Kush",
+      "cultivar": "OG Lime Kush",
+      "type": "Sativa",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 5.5,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,50 €/g): Sativa · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-zoiks-26-1-mot-motorgas",
+      "name": "ZOIKS 26/1 MOT Motorgas",
+      "cultivar": "Motorgas",
+      "type": "Hybrid",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 5.5,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,50 €/g): Hybrid · THC 26 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-22-1-fd-pt-forbidden-dream",
+      "name": "enua 22/1 FD PT Forbidden Dream",
+      "cultivar": "PT Forbidden Dream",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 5.5,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,50 €/g): Hybrid · THC 22 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-26-1-amici-bh-blueberry-headband",
+      "name": "26/1 Amici BH Blueberry Headband",
+      "cultivar": "26/1 Amici BH Blueberry Headband",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 1,
+      "pricePerGram": 5.5,
+      "terpenes": [
+        "Myrcen",
+        "Alpha-Pinen",
+        "Linalool"
+      ],
+      "aroma": "Blaubeere, süße Vanille, Kiefernnadel",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,50 €/g): Indica · THC 26 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-organic-sweetgrass-mcc-27-1-mint-chocolate-chips",
+      "name": "Organic Sweetgrass MCC 27/1 Mint Chocolate Chips",
+      "cultivar": "Organic Sweetgrass MCC 27/1 Mint Chocolate Chips",
+      "type": "Hybrid",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 5.52,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,52 €/g): Hybrid · THC 27 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-cantourage-mac-1",
+      "name": "Cantourage MAC 1+",
+      "cultivar": "Cantourage MAC 1+",
+      "type": "Hybrid",
+      "thc": 27.5,
+      "cbd": 0.5,
+      "pricePerGram": 5.59,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,59 €/g): Hybrid · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-hybrid-forte-bc-lemon-cookies",
+      "name": "Cannamedical Hybrid Forte BC Lemon Cookies",
+      "cultivar": "Cannamedical Hybrid Forte BC Lemon Cookies",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 5.62,
+      "terpenes": [
+        "Limonen",
+        "Myrcen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrone, Blutorange, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,62 €/g): Hybrid · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-27-1-amici-wc-wedding-cake",
+      "name": "27/1 Amici WC Wedding Cake",
+      "cultivar": "27/1 Amici WC Wedding Cake",
+      "type": "Hybrid",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 5.7,
+      "terpenes": [
+        "Myrcen",
+        "Limonen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,70 €/g): Hybrid · THC 27 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cresco-rse-32-1-jack-black",
+      "name": "Cresco RSE 32/1 Jack Black",
+      "cultivar": "Cresco RSE 32/1 Jack Black",
+      "type": "Sativa",
+      "thc": 32,
+      "cbd": 0.5,
+      "pricePerGram": 5.79,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,79 €/g): Sativa · THC 32 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-22-1-sam-ca-super-alien-mints",
+      "name": "Enua 22/1 SAM CA Super Alien Mints",
+      "cultivar": "CA Super Alien Mints",
+      "type": "Indica",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 5.89,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,89 €/g): Indica · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-cck-ca-cold-creek-kush",
+      "name": "enua 25/1 CCK CA Cold Creek Kush",
+      "cultivar": "CA Cold Creek Kush",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 5.9,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,90 €/g): Hybrid · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-signature-23-1-wb-waffle-bites",
+      "name": "avaay SIGNATURE 23/1 WB Waffle Bites",
+      "cultivar": "avaay SIGNATURE 23/1 WB Waffle Bites",
+      "type": "Indica",
+      "thc": 23,
+      "cbd": 0.5,
+      "pricePerGram": 5.9,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,90 €/g): Indica · THC 23 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-27-1-ps3-bkd-baked-animal",
+      "name": "Enua 27/1 PS3 BKD Baked Animal",
+      "cultivar": "PS3 BKD Baked Animal",
+      "type": "Hybrid",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 5.9,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,90 €/g): Hybrid · THC 27 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-cm-28-1-craft-lotus",
+      "name": "Cannamedical CM 28/1 Craft Lotus",
+      "cultivar": "Cannamedical CM 28/1 Craft Lotus",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 5.98,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,98 €/g): Hybrid · THC 28 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-ma-crazy-rntz",
+      "name": "Cannamedical Indica forte MA Crazy Rntz",
+      "cultivar": "Cannamedical Indica forte MA Crazy Rntz",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 5.99,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,99 €/g): Indica · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-anf-ca-animal-face",
+      "name": "enua 25/1 ANF CA Animal Face",
+      "cultivar": "CA Animal Face",
+      "type": "Sativa",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 5.99,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,99 €/g): Sativa · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-aleph-rose-18-1-tropicana-cookies",
+      "name": "aleph rose 18/1 Tropicana Cookies",
+      "cultivar": "aleph rose 18/1 Tropicana Cookies",
+      "type": "Sativa",
+      "thc": 18,
+      "cbd": 1,
+      "pricePerGram": 5.99,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Linalool",
+        "Terpinolen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,99 €/g): Sativa · THC 18 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-forte-nm-goofiez",
+      "name": "Cannamedical Sativa forte NM Goofiez",
+      "cultivar": "Cannamedical Sativa forte NM Goofiez",
+      "type": "Sativa",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 5.99,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,99 €/g): Sativa · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-vasco-pr-27-1-pave-runtz",
+      "name": "Vasco PR 27/1 Pave Runtz",
+      "cultivar": "Vasco PR 27/1 Pave Runtz",
+      "type": "Indica",
+      "thc": 27,
+      "cbd": 1,
+      "pricePerGram": 5.99,
+      "terpenes": [
+        "Limonen",
+        "Linalool",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,99 €/g): Indica · THC 27 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-26-1-amici-cm-cereal-milk",
+      "name": "26/1 Amici CM Cereal Milk",
+      "cultivar": "26/1 Amici CM Cereal Milk",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 5.99,
+      "terpenes": [
+        "Myrcen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,99 €/g): Indica · THC 26 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-ultimate-nm-blue-lavender",
+      "name": "Cannamedical Sativa Ultimate NM Blue Lavender",
+      "cultivar": "Cannamedical Sativa Ultimate NM Blue Lavender",
+      "type": "Sativa",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 5.99,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,99 €/g): Sativa · THC 30 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-tilray-craft-thc25-amh-amnesia-haze",
+      "name": "Tilray Craft THC25 AMH Amnesia Haze",
+      "cultivar": "Tilray Craft THC25 AMH Amnesia Haze",
+      "type": "Sativa",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 5.99,
+      "terpenes": [
+        "Linalool",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (5,99 €/g): Sativa · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-22-1-jlsy-ca-jealousy",
+      "name": "enua 22/1 JLSY CA Jealousy",
+      "cultivar": "CA Jealousy",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 6,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,00 €/g): Hybrid · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-22-1-amici-bh-blueberry-headband",
+      "name": "22/1 Amici BH Blueberry Headband",
+      "cultivar": "22/1 Amici BH Blueberry Headband",
+      "type": "Indica",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 6.1,
+      "terpenes": [
+        "Linalool",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Blaubeere, süße Vanille, Kiefernnadel",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,10 €/g): Indica · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-ultra-nm-polar-cookies",
+      "name": "Cannamedical Sativa Ultra NM Polar Cookies",
+      "cultivar": "Cannamedical Sativa Ultra NM Polar Cookies",
+      "type": "Sativa",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 6.14,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,14 €/g): Sativa · THC 30 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-avaay-18-1-mco-mac-s-cookies",
+      "name": "avaay 18/1 MCO Mac’s Cookies",
+      "cultivar": "Mac’s Cookies",
+      "type": "Hybrid",
+      "thc": 18,
+      "cbd": 0.5,
+      "pricePerGram": 6.14,
+      "terpenes": [
+        "Limonen",
+        "Alpha-Pinen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,14 €/g): Hybrid · THC 18 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-zoiks-26-1-gck-gg4-x-critical-kush",
+      "name": "ZOIKS 26/1 GCK GG4 x Critical Kush",
+      "cultivar": "GG4 x Critical Kush",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 1,
+      "pricePerGram": 6.15,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,15 €/g): Indica · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-ssv-ca-25-1-sweet-san-valley",
+      "name": "enua SSV CA 25/1 Sweet San Valley",
+      "cultivar": "enua SSV CA 25/1 Sweet San Valley",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 6.2,
+      "terpenes": [
+        "Myrcen",
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,20 €/g): Indica · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-signature-28-1-wb-waffle-bites",
+      "name": "avaay SIGNATURE 28/1 WB Waffle Bites",
+      "cultivar": "avaay SIGNATURE 28/1 WB Waffle Bites",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 6.26,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,26 €/g): Indica · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-27-1-dsh-ca-dark-shadow-haze",
+      "name": "enua 27/1 DSH CA Dark Shadow Haze",
+      "cultivar": "CA Dark Shadow Haze",
+      "type": "Hybrid",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 6.45,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,45 €/g): Hybrid · THC 27 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-31-1-scg-super-citra-g",
+      "name": "avaay 31/1 SCG Super Citra G",
+      "cultivar": "Super Citra G",
+      "type": "Sativa",
+      "thc": 31,
+      "cbd": 0.5,
+      "pricePerGram": 6.46,
+      "terpenes": [
+        "Humulen",
+        "Alpha-Pinen",
+        "Ocimen",
+        "Linalool",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Grapefruit, frische Kiefer, Hopfenblüte",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,46 €/g): Sativa · THC 31 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-22-1-afsc-ca-animal-face-sherb-crasher",
+      "name": "enua 22/1 AFSC CA Animal Face Sherb Crasher",
+      "cultivar": "CA Animal Face Sherb Crasher",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 6.49,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,49 €/g): Hybrid · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-medical-saints-18-1-csw-cinnamon-swirl",
+      "name": "Medical Saints 18/1 CSW Cinnamon Swirl",
+      "cultivar": "Medical Saints 18/1 CSW Cinnamon Swirl",
+      "type": "Hybrid",
+      "thc": 18,
+      "cbd": 1,
+      "pricePerGram": 6.49,
+      "terpenes": [
+        "Alpha-Pinen",
+        "Linalool",
+        "Beta-Caryophyllen",
+        "Humulen",
+        "Limonen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,49 €/g): Hybrid · THC 18 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-nice-33-1-ozk-ozark",
+      "name": "NICE 33/1 OZK Ozark",
+      "cultivar": "Ozark",
+      "type": "Sativa",
+      "thc": 33,
+      "cbd": 0.5,
+      "pricePerGram": 6.5,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,50 €/g): Sativa · THC 33 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-30-1-jgf-jungle-fumes",
+      "name": "enua 30/1 JGF Jungle Fumes",
+      "cultivar": "Jungle Fumes",
+      "type": "Sativa",
+      "thc": 30,
+      "cbd": 1,
+      "pricePerGram": 6.59,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Tropische Zitrusfrucht, Diesel, schwarzer Pfeffer",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,59 €/g): Sativa · THC 30 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-33-1-jgf-jungle-fumes",
+      "name": "enua 33/1 JGF Jungle Fumes",
+      "cultivar": "Jungle Fumes",
+      "type": "Sativa",
+      "thc": 33,
+      "cbd": 1,
+      "pricePerGram": 6.59,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Tropische Zitrusfrucht, Diesel, schwarzer Pfeffer",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,59 €/g): Sativa · THC 33 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-bathera-25-1-bz-blue-z",
+      "name": "Bathera 25/1 BZ Blue Z",
+      "cultivar": "Blue Z",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 6.65,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,65 €/g): Indica · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-27-1-cck-ca-cold-creek-kush",
+      "name": "enua 27/1 CCK CA Cold Creek Kush",
+      "cultivar": "CA Cold Creek Kush",
+      "type": "Hybrid",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 6.7,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,70 €/g): Hybrid · THC 27 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-bathera-28-1-fa-facetz",
+      "name": "Bathera 28/1 FA Facetz",
+      "cultivar": "Facetz",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 6.7,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,70 €/g): Indica · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-remexian-33-1-vcc-gwa-g-wagon",
+      "name": "Remexian 33/1 VCC GWA G Wagon",
+      "cultivar": "GWA G Wagon",
+      "type": "Indica",
+      "thc": 31.5,
+      "cbd": 0.5,
+      "pricePerGram": 6.8,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Limonen",
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,80 €/g): Indica · THC 32 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-28-1-amici-cm-cereal-milk",
+      "name": "28/1 Amici CM Cereal Milk",
+      "cultivar": "28/1 Amici CM Cereal Milk",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 1,
+      "pricePerGram": 6.85,
+      "terpenes": [
+        "Myrcen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,85 €/g): Indica · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-cm-28-1-dm-diamond-mints",
+      "name": "Cannamedical CM 28/1 DM Diamond Mints",
+      "cultivar": "Cannamedical CM 28/1 DM Diamond Mints",
+      "type": "Sativa",
+      "thc": 25.8,
+      "cbd": 1,
+      "pricePerGram": 6.88,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,88 €/g): Sativa · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-forte-nm-amsterdam-amnesia",
+      "name": "Cannamedical Sativa Forte NM Amsterdam Amnesia",
+      "cultivar": "Cannamedical Sativa Forte NM Amsterdam Amnesia",
+      "type": "Sativa",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 6.88,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,88 €/g): Sativa · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-ultra-au-lkc-la-kush-cake",
+      "name": "Cannamedical indica Ultra AU LKC LA Kush Cake",
+      "cultivar": "Cannamedical indica Ultra AU LKC LA Kush Cake",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 1,
+      "pricePerGram": 6.89,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,89 €/g): Indica · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-gpp-ca-gelly-popper",
+      "name": "enua 25/1 GPP CA Gelly Popper",
+      "cultivar": "CA Gelly Popper",
+      "type": "Sativa",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 6.9,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,90 €/g): Sativa · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-signature-26-1-wb-waffle-bites",
+      "name": "avaay SIGNATURE 26/1 WB Waffle Bites",
+      "cultivar": "avaay SIGNATURE 26/1 WB Waffle Bites",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 1,
+      "pricePerGram": 6.9,
+      "terpenes": [
+        "Alpha-Pinen",
+        "Beta-Caryophyllen",
+        "Limonen",
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,90 €/g): Indica · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-hybrid-ultimate-sf-afghan-bubba-kush",
+      "name": "Cannamedical Hybrid ultimate SF Afghan Bubba Kush",
+      "cultivar": "Cannamedical Hybrid ultimate SF Afghan Bubba Kush",
+      "type": "Hybrid",
+      "thc": 33,
+      "cbd": 0.5,
+      "pricePerGram": 6.9,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,90 €/g): Hybrid · THC 33 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-enua-27-1-psz-ca-zainbow",
+      "name": "enua 27/1 PSZ CA Zainbow",
+      "cultivar": "CA Zainbow",
+      "type": "Hybrid",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 6.95,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,95 €/g): Indica · THC 27 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-enua-30-1-slc-ca-slurricane",
+      "name": "enua 30/1 SLC CA Slurricane",
+      "cultivar": "CA Slurricane",
+      "type": "Hybrid",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 6.99,
+      "terpenes": [
+        "Linalool",
+        "Limonen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,99 €/g): Hybrid · THC 30 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-tannenbusch-26-1-tf-tubitti-frubitti",
+      "name": "Tannenbusch 26/1 TF Tubitti Frubitti",
+      "cultivar": "Tubitti Frubitti",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 1,
+      "pricePerGram": 6.99,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Humulen",
+        "Myrcen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,99 €/g): Indica · THC 26 % · Preis von vor 51 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-ultra-28-1-nm-polar-cookies",
+      "name": "Cannamedical Sativa Ultra 28/1 NM Polar Cookies",
+      "cultivar": "Cannamedical Sativa Ultra 28/1 NM Polar Cookies",
+      "type": "Sativa",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 6.99,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,99 €/g): Sativa · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-ultra-au-green-delight",
+      "name": "Cannamedical Indica ultra AU Green Delight",
+      "cultivar": "Cannamedical Indica ultra AU Green Delight",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 6.99,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (6,99 €/g): Indica · THC 28 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-tta-ca-titanimal",
+      "name": "enua 25/1 TTA CA Titanimal",
+      "cultivar": "CA Titanimal",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 7,
+      "terpenes": [
+        "Linalool",
+        "Beta-Caryophyllen",
+        "Humulen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,00 €/g): Indica · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-wck-ca-la-kush-cake",
+      "name": "Enua 25/1 WCK CA LA Kush Cake",
+      "cultivar": "CA LA Kush Cake",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 7,
+      "terpenes": [
+        "Limonen",
+        "Myrcen",
+        "Linalool"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,00 €/g): Indica · THC 25 % · Preis von vor 50 Tagen"
+    },
+    {
+      "id": "cp-demecan-craft-magister-26-1-bm-black-marker",
+      "name": "Demecan Craft Magister 26/1 BM Black Marker",
+      "cultivar": "Demecan Craft Magister 26/1 BM Black Marker",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 7.2,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,20 €/g): Indica · THC 26 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-peace-naturals-33-1-sc-space-cake",
+      "name": "Peace Naturals 33/1 SC Space Cake",
+      "cultivar": "Peace Naturals 33/1 SC Space Cake",
+      "type": "Sativa",
+      "thc": 33,
+      "cbd": 0.5,
+      "pricePerGram": 7.25,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,25 €/g): Sativa · THC 33 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-barongo-26-1-vpr-lemon-viper-mimosa",
+      "name": "Barongo 26/1 VPR Lemon Viper Mimosa",
+      "cultivar": "Lemon Viper Mimosa",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 1,
+      "pricePerGram": 7.25,
+      "terpenes": [
+        "Limonen",
+        "Myrcen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrone, Blutorange, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,25 €/g): Indica · THC 26 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-avaay-signature-31-1-ogc-ocean-grown-cookies",
+      "name": "avaay SIGNATURE 31/1 OGC Ocean Grown Cookies",
+      "cultivar": "avaay SIGNATURE 31/1 OGC Ocean Grown Cookies",
+      "type": "Indica",
+      "thc": 31,
+      "cbd": 0.5,
+      "pricePerGram": 7.27,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,27 €/g): Indica · THC 31 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-avaay-29-1-scp-sour-cherry-punch",
+      "name": "avaay 29/1 SCP Sour Cherry Punch",
+      "cultivar": "Sour Cherry Punch",
+      "type": "Indica",
+      "thc": 29,
+      "cbd": 0.5,
+      "pricePerGram": 7.3,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Saure Kirsche, rote Beere, erdige Würze",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,30 €/g): Indica · THC 29 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-26-1-iuvo-oc-mangorita",
+      "name": "26/1 IUVO OC Mangorita",
+      "cultivar": "26/1 IUVO OC Mangorita",
+      "type": "Sativa",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 7.39,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,39 €/g): Sativa · THC 26 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-pedanios-27-1-bly-ca-black-jelly",
+      "name": "Pedanios 27/1 BLY-CA Black Jelly",
+      "cultivar": "BLY-CA Black Jelly",
+      "type": "Sativa",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 7.49,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Limonen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,49 €/g): Sativa · THC 27 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-hybrid-forte-24-1-garlic-truffle",
+      "name": "Cannamedical Hybrid Forte 24/1 Garlic Truffle",
+      "cultivar": "Cannamedical Hybrid Forte 24/1 Garlic Truffle",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 7.49,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,49 €/g): Hybrid · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cm-25-1-skc-sun-county-kush",
+      "name": "CM 25/1 SKC Sun County Kush",
+      "cultivar": "Sun County Kush",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 1,
+      "pricePerGram": 7.49,
+      "terpenes": [
+        "Myrcen",
+        "Limonen",
+        "Terpinolen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,49 €/g): Indica · THC 25 % · Preis von vor 84 Tagen"
+    },
+    {
+      "id": "cp-30-1-iuvo-oc-platinum-oranges",
+      "name": "30/1 IUVO OC Platinum Oranges",
+      "cultivar": "30/1 IUVO OC Platinum Oranges",
+      "type": "Hybrid",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 7.49,
+      "terpenes": [
+        "Limonen",
+        "Myrcen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrone, Blutorange, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,49 €/g): Hybrid · THC 30 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-sj-ca-splitter-jelato",
+      "name": "enua 25/1 SJ CA Splitter Jelato",
+      "cultivar": "CA Splitter Jelato",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 7.5,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,50 €/g): Indica · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-24-1-iuvo-oc-killer-cupcake",
+      "name": "24/1 IUVO OC Killer Cupcake",
+      "cultivar": "24/1 IUVO OC Killer Cupcake",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 1,
+      "pricePerGram": 7.5,
+      "terpenes": [
+        "Limonen",
+        "Linalool",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,50 €/g): Hybrid · THC 24 % · Preis von vor 51 Tagen"
+    },
+    {
+      "id": "cp-bathera-25-1-ssh-super-silver-haze",
+      "name": "Bathera 25/1 SSH Super Silver Haze",
+      "cultivar": "Super Silver Haze",
+      "type": "Hybrid",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 7.5,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,50 €/g): Hybrid · THC 25 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-bathera-28-1-ab-apples-and-bananas",
+      "name": "Bathera 28/1 AB Apples and Bananas",
+      "cultivar": "Apples and Bananas",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 7.5,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,50 €/g): Hybrid · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-bathera-28-1-cm-cereal-milk",
+      "name": "Bathera 28/1 CM Cereal Milk",
+      "cultivar": "Cereal Milk",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 7.5,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Limonen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,50 €/g): Hybrid · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-avaay-signature-23-1-byy-blueberry-yum-yum",
+      "name": "avaay SIGNATURE 23/1 BYY Blueberry Yum Yum",
+      "cultivar": "avaay SIGNATURE 23/1 BYY Blueberry Yum Yum",
+      "type": "Indica",
+      "thc": 23,
+      "cbd": 0.5,
+      "pricePerGram": 7.58,
+      "terpenes": [
+        "Myrcen",
+        "Alpha-Pinen",
+        "Linalool"
+      ],
+      "aroma": "Blaubeere, süße Vanille, Kiefernnadel",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,58 €/g): Indica · THC 23 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-27-1-aab-ca-blue-gelatti",
+      "name": "enua 27/1 AAB CA Blue Gelatti",
+      "cultivar": "CA Blue Gelatti",
+      "type": "Hybrid",
+      "thc": 27,
+      "cbd": 1,
+      "pricePerGram": 7.6,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,60 €/g): Hybrid · THC 27 % · Preis von vor 51 Tagen"
+    },
+    {
+      "id": "cp-24-1-iuvo-oc-selene",
+      "name": "24/1 IUVO OC Selene",
+      "cultivar": "24/1 IUVO OC Selene",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 7.64,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Linalool",
+        "Myrcen",
+        "Limonen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,64 €/g): Hybrid · THC 24 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-20-1-iuvo-oc-temptation",
+      "name": "20/1 IUVO OC Temptation",
+      "cultivar": "20/1 IUVO OC Temptation",
+      "type": "Hybrid",
+      "thc": 20,
+      "cbd": 1,
+      "pricePerGram": 7.68,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,68 €/g): Hybrid · THC 20 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-20-1-iuvo-oc",
+      "name": "20/1 IUVO OC",
+      "cultivar": "20/1 IUVO OC",
+      "type": "Hybrid",
+      "thc": 20,
+      "cbd": 1,
+      "pricePerGram": 7.68,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,68 €/g): Sativa · THC 20 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-avaay-27-1-did-do-si-dos",
+      "name": "avaay 27/1 DID Do-Si-Dos",
+      "cultivar": "Do-Si-Dos",
+      "type": "Hybrid",
+      "thc": 26.1,
+      "cbd": 0.5,
+      "pricePerGram": 7.7,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,70 €/g): Hybrid · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-forte-nm-wedding-tree",
+      "name": "Cannamedical Sativa forte NM Wedding Tree",
+      "cultivar": "Cannamedical Sativa forte NM Wedding Tree",
+      "type": "Sativa",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 7.71,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,71 €/g): Sativa · THC 24 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-enua-30-1-lhz-ca-lemonade-haze",
+      "name": "enua 30/1 LHZ CA Lemonade Haze",
+      "cultivar": "CA Lemonade Haze",
+      "type": "Sativa",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 7.74,
+      "terpenes": [
+        "Limonen",
+        "Linalool",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrone, Blutorange, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,74 €/g): Sativa · THC 30 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-22-1-bnm-ca-banana-mints",
+      "name": "enua 22/1 BNM CA Banana Mints",
+      "cultivar": "CA Banana Mints",
+      "type": "Indica",
+      "thc": 23.4,
+      "cbd": 0.5,
+      "pricePerGram": 7.75,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Limonen",
+        "Myrcen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,75 €/g): Indica · THC 23 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-j31-ca-jokers-31",
+      "name": "enua 25/1 J31 CA Jokers #31",
+      "cultivar": "J31 CA Jokers #31",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 7.75,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,75 €/g): Indica · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-signature-26-1-lem-lemon-loaf",
+      "name": "avaay SIGNATURE 26/1 LEM Lemon Loaf",
+      "cultivar": "avaay SIGNATURE 26/1 LEM Lemon Loaf",
+      "type": "Sativa",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 7.77,
+      "terpenes": [
+        "Limonen",
+        "Myrcen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrone, Blutorange, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,77 €/g): Sativa · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-30-1-8bk-ca-8-ball-kush",
+      "name": "enua 30/1 8BK CA 8 Ball Kush",
+      "cultivar": "8BK CA 8 Ball Kush",
+      "type": "Indica",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 7.79,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Humulen",
+        "Limonen",
+        "Linalool"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,79 €/g): Indica · THC 30 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-20-1-bnr-ca-blue-nerdz",
+      "name": "enua 20/1 BNR CA Blue Nerdz",
+      "cultivar": "CA Blue Nerdz",
+      "type": "Sativa",
+      "thc": 20,
+      "cbd": 0.5,
+      "pricePerGram": 7.8,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Limonen",
+        "Linalool"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,80 €/g): Sativa · THC 20 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-30-1-cck-gbz-ca-guava-barz",
+      "name": "enua 30/1 CCK-GBZ CA Guava Barz",
+      "cultivar": "CCK-GBZ CA Guava Barz",
+      "type": "Hybrid",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 7.8,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,80 €/g): Hybrid · THC 30 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-28-1-iuvo-oc-loki",
+      "name": "28/1 IUVO OC Loki",
+      "cultivar": "28/1 IUVO OC Loki",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 7.84,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,84 €/g): Hybrid · THC 28 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-cm-31-1-spc-space-cake",
+      "name": "Cannamedical CM 31/1 SPC Space Cake",
+      "cultivar": "Cannamedical CM 31/1 SPC Space Cake",
+      "type": "Indica",
+      "thc": 32.2,
+      "cbd": 0.5,
+      "pricePerGram": 7.88,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,88 €/g): Indica · THC 32 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-classic-au-tangie-chem",
+      "name": "Cannamedical Sativa classic AU Tangie Chem",
+      "cultivar": "Cannamedical Sativa classic AU Tangie Chem",
+      "type": "Sativa",
+      "thc": 20,
+      "cbd": 0.5,
+      "pricePerGram": 7.9,
+      "terpenes": [
+        "Linalool",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Zitrone, Blutorange, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,90 €/g): Sativa · THC 20 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-indica-forte-el-jefe",
+      "name": "Cannamedical Indica forte El Jefe",
+      "cultivar": "Cannamedical Indica forte El Jefe",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 7.95,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,95 €/g): Indica · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-cm-24-1-pg-platinum-grapes",
+      "name": "Cannamedical CM 24/1 PG Platinum Grapes",
+      "cultivar": "Cannamedical CM 24/1 PG Platinum Grapes",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 7.95,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,95 €/g): Hybrid · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-khalifa-28-1-km-khalifa-mints",
+      "name": "avaay Khalifa 28/1 KM Khalifa Mints",
+      "cultivar": "avaay Khalifa 28/1 KM Khalifa Mints",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 7.95,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,95 €/g): Hybrid · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-24-1-iuvo-oc-neutronium",
+      "name": "24/1 IUVO OC Neutronium",
+      "cultivar": "24/1 IUVO OC Neutronium",
+      "type": "Hybrid",
+      "thc": 23.33,
+      "cbd": 1,
+      "pricePerGram": 7.95,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,95 €/g): Hybrid · THC 23 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-28-1-iuvo-kc-oj-zainbow",
+      "name": "28/1 IUVO KC OJ Zainbow",
+      "cultivar": "28/1 IUVO KC OJ Zainbow",
+      "type": "Sativa",
+      "thc": 28,
+      "cbd": 1,
+      "pricePerGram": 7.95,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,95 €/g): Sativa · THC 28 % · Preis von vor 51 Tagen"
+    },
+    {
+      "id": "cp-24-1-iuvo-kc-kucci",
+      "name": "24/1 IUVO KC Kucci",
+      "cultivar": "24/1 IUVO KC Kucci",
+      "type": "Sativa",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 7.98,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,98 €/g): Sativa · THC 24 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-hybrid-forte-24-1-nm-gorilla-zkittlez",
+      "name": "Cannamedical Hybrid Forte 24/1 NM Gorilla Zkittlez",
+      "cultivar": "Cannamedical Hybrid Forte 24/1 NM Gorilla Zkittlez",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 7.99,
+      "terpenes": [
+        "Limonen",
+        "Myrcen",
+        "Linalool",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,99 €/g): Hybrid · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-aleph-amber-24-1-mango-kush",
+      "name": "aleph amber 24/1 Mango Kush",
+      "cultivar": "aleph amber 24/1 Mango Kush",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 7.99,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,99 €/g): Indica · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-28-1-gnc-grapes-and-cream",
+      "name": "avaay 28/1 GNC Grapes and Cream",
+      "cultivar": "Grapes and Cream",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 7.99,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,99 €/g): Indica · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-35-1-scg-super-citra-g",
+      "name": "avaay 35/1 SCG Super Citra G",
+      "cultivar": "Super Citra G",
+      "type": "Sativa",
+      "thc": 35,
+      "cbd": 0.5,
+      "pricePerGram": 7.99,
+      "terpenes": [
+        "Humulen",
+        "Alpha-Pinen",
+        "Ocimen",
+        "Linalool",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Grapefruit, frische Kiefer, Hopfenblüte",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,99 €/g): Sativa · THC 35 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-30-1-mmn-ca-marshmallow-man",
+      "name": "enua 30/1 MMN CA Marshmallow Man",
+      "cultivar": "CA Marshmallow Man",
+      "type": "Indica",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 7.99,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,99 €/g): Indica · THC 30 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-30-1-iuvo-sq-apples-amp-bananas",
+      "name": "30/1 IUVO SQ Apples &amp; Bananas",
+      "cultivar": "30/1 IUVO SQ Apples &amp; Bananas",
+      "type": "Hybrid",
+      "thc": 30,
+      "cbd": 1,
+      "pricePerGram": 7.99,
+      "terpenes": [
+        "Linalool",
+        "Limonen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (7,99 €/g): Hybrid · THC 30 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-bathera-28-1-permanent-marker",
+      "name": "Bathera 28/1 Permanent Marker",
+      "cultivar": "Permanent Marker",
+      "type": "Sativa",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 8,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,00 €/g): Sativa · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-avaay-signature-26-1-byy-blueberry-yum-yum",
+      "name": "avaay SIGNATURE 26/1 BYY Blueberry Yum Yum",
+      "cultivar": "avaay SIGNATURE 26/1 BYY Blueberry Yum Yum",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 8.06,
+      "terpenes": [
+        "Myrcen",
+        "Alpha-Pinen",
+        "Linalool"
+      ],
+      "aroma": "Blaubeere, süße Vanille, Kiefernnadel",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,06 €/g): Indica · THC 26 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-24-1-iuvo-kc-petal-perfume",
+      "name": "24/1 IUVO KC Petal Perfume",
+      "cultivar": "24/1 IUVO KC Petal Perfume",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 8.29,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,29 €/g): Hybrid · THC 24 % · Preis von vor 48 Tagen"
+    },
+    {
+      "id": "cp-avaay-34-1-scp-sour-cherry-punch",
+      "name": "avaay 34/1 SCP Sour Cherry Punch",
+      "cultivar": "Sour Cherry Punch",
+      "type": "Indica",
+      "thc": 34,
+      "cbd": 1,
+      "pricePerGram": 8.34,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Saure Kirsche, rote Beere, erdige Würze",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,34 €/g): Indica · THC 34 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-24-1-bpm-baby-pam",
+      "name": "avaay 24/1 BPM Baby Pam",
+      "cultivar": "Baby Pam",
+      "type": "Hybrid",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 8.35,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,35 €/g): Hybrid · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-khalifa-28-1-kk-khalifa-kush",
+      "name": "avaay Khalifa 28/1 KK Khalifa Kush",
+      "cultivar": "avaay Khalifa 28/1 KK Khalifa Kush",
+      "type": "Hybrid",
+      "thc": 27.8,
+      "cbd": 0.5,
+      "pricePerGram": 8.4,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,40 €/g): Hybrid · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-36-1-jgf-ca-jungle-fumes",
+      "name": "enua 36/1 JGF CA Jungle Fumes",
+      "cultivar": "CA Jungle Fumes",
+      "type": "Sativa",
+      "thc": 36,
+      "cbd": 0.5,
+      "pricePerGram": 8.4,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Tropische Zitrusfrucht, Diesel, schwarzer Pfeffer",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,40 €/g): Sativa · THC 36 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-25-1-udc-ca-upside-down-cake",
+      "name": "enua 25/1 UDC CA Upside Down Cake",
+      "cultivar": "CA Upside Down Cake",
+      "type": "Hybrid",
+      "thc": 25.5,
+      "cbd": 0.5,
+      "pricePerGram": 8.45,
+      "terpenes": [
+        "Myrcen",
+        "Terpinolen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,45 €/g): Hybrid · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-aleph-fire-26-1-amnesia-skittlez",
+      "name": "aleph Fire 26/1 Amnesia Skittlez",
+      "cultivar": "aleph Fire 26/1 Amnesia Skittlez",
+      "type": "Sativa",
+      "thc": 26,
+      "cbd": 1,
+      "pricePerGram": 8.45,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,45 €/g): Sativa · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-24-1-cp-candy-pav",
+      "name": "avaay 24/1 CP Candy Pavé",
+      "cultivar": "Candy Pavé",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 8.45,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,45 €/g): Indica · THC 24 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-avaay-28-1-ahc-amnesia-haze-cake",
+      "name": "avaay 28/1 AHC Amnesia Haze Cake",
+      "cultivar": "Amnesia Haze Cake",
+      "type": "Sativa",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 8.49,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,49 €/g): Sativa · THC 28 % · Preis von vor 15 Tagen"
+    },
+    {
+      "id": "cp-enua-27-1-tta-ca-titanimal",
+      "name": "enua 27/1 TTA CA Titanimal",
+      "cultivar": "CA Titanimal",
+      "type": "Indica",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 8.49,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,49 €/g): Indica · THC 27 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-hybrid-forte-nm-rainbow-jungle",
+      "name": "Cannamedical Hybrid Forte NM Rainbow Jungle",
+      "cultivar": "Cannamedical Hybrid Forte NM Rainbow Jungle",
+      "type": "Sativa",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 8.49,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,49 €/g): Sativa · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-27-1-stp-ca-strawberry-pav",
+      "name": "enua 27/1 STP CA Strawberry Pavé",
+      "cultivar": "CA Strawberry Pavé",
+      "type": "Hybrid",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 8.5,
+      "terpenes": [
+        "Linalool",
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,50 €/g): Hybrid · THC 27 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-demecan-core-golden-horizon-31-01-golden-goat",
+      "name": "Demecan Core Golden Horizon 31:01 Golden Goat",
+      "cultivar": "Demecan Core Golden Horizon 31:01 Golden Goat",
+      "type": "Sativa",
+      "thc": 31,
+      "cbd": 1,
+      "pricePerGram": 8.5,
+      "terpenes": [
+        "Myrcen",
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,50 €/g): Sativa · THC 31 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-tyson-2-0-22-1-frozen-fist",
+      "name": "TYSON 2.0 22/1 Frozen Fist",
+      "cultivar": ".0 22/1 Frozen Fist",
+      "type": "Hybrid",
+      "thc": 22,
+      "cbd": 1,
+      "pricePerGram": 8.55,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,55 €/g): Hybrid · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-28-1-iuvo-oc-killer-cupcake",
+      "name": "28/1 IUVO OC Killer Cupcake",
+      "cultivar": "28/1 IUVO OC Killer Cupcake",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 1,
+      "pricePerGram": 8.6,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,60 €/g): Hybrid · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-avaay-31-1-spc-space-cake",
+      "name": "avaay 31/1 SPC Space Cake",
+      "cultivar": "Space Cake",
+      "type": "Hybrid",
+      "thc": 31,
+      "cbd": 0.5,
+      "pricePerGram": 8.69,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,69 €/g): Hybrid · THC 31 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-avaay-khalifa-28-1-pb-point-breeze",
+      "name": "avaay Khalifa 28/1 PB Point Breeze",
+      "cultivar": "avaay Khalifa 28/1 PB Point Breeze",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 8.7,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,70 €/g): Indica · THC 28 % · Preis von vor 49 Tagen"
+    },
+    {
+      "id": "cp-avaay-34-1-jfp-jet-fuel-pie",
+      "name": "avaay 34/1 JFP Jet Fuel Pie",
+      "cultivar": "Jet Fuel Pie",
+      "type": "Indica",
+      "thc": 34,
+      "cbd": 0.5,
+      "pricePerGram": 8.75,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,75 €/g): Indica · THC 34 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-aleph-matterhorn-21-1-banjo",
+      "name": "aleph Matterhorn 21/1 Banjo",
+      "cultivar": "aleph Matterhorn 21/1 Banjo",
+      "type": "Sativa",
+      "thc": 21,
+      "cbd": 1,
+      "pricePerGram": 8.75,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,75 €/g): Sativa · THC 21 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-khalifa-32-1-kk-khalifa-kush",
+      "name": "avaay Khalifa 32/1 KK Khalifa Kush",
+      "cultivar": "avaay Khalifa 32/1 KK Khalifa Kush",
+      "type": "Hybrid",
+      "thc": 32,
+      "cbd": 0.5,
+      "pricePerGram": 8.9,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,90 €/g): Hybrid · THC 32 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-27-1-gpp-ca-gelly-popper",
+      "name": "enua 27/1 GPP CA Gelly Popper",
+      "cultivar": "CA Gelly Popper",
+      "type": "Sativa",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 8.9,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Humulen",
+        "Myrcen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,90 €/g): Sativa · THC 27 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-bedrocan-cannabis-flos-22-1",
+      "name": "Bedrocan Cannabis Flos 22/1",
+      "cultivar": "Bedrocan Cannabis Flos 22/1",
+      "type": "Sativa",
+      "thc": 22,
+      "cbd": 0.5,
+      "pricePerGram": 8.95,
+      "terpenes": [
+        "Limonen",
+        "Terpinolen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,95 €/g): Sativa · THC 22 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-29-1-cp-candy-pave",
+      "name": "avaay 29/1 CP Candy Pave",
+      "cultivar": "Candy Pave",
+      "type": "Indica",
+      "thc": 29,
+      "cbd": 1,
+      "pricePerGram": 8.95,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (8,95 €/g): Indica · THC 29 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-tyson-2-0-26-1-alexander-the-great",
+      "name": "TYSON 2.0 26/1 Alexander The Great",
+      "cultivar": ".0 26/1 Alexander The Great",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 1,
+      "pricePerGram": 9.2,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,20 €/g): Indica · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-32-1-ahc-amnesia-haze-cake",
+      "name": "avaay 32/1 AHC Amnesia Haze Cake",
+      "cultivar": "Amnesia Haze Cake",
+      "type": "Sativa",
+      "thc": 32,
+      "cbd": 0.5,
+      "pricePerGram": 9.29,
+      "terpenes": [
+        "Terpinolen",
+        "Ocimen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrusschale, Muskat, Kiefernharz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,29 €/g): Sativa · THC 32 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-tannenbusch-31-1-tf-tubitti-frubitti",
+      "name": "Tannenbusch 31/1 TF Tubitti Frubitti",
+      "cultivar": "Tubitti Frubitti",
+      "type": "Indica",
+      "thc": 31,
+      "cbd": 1,
+      "pricePerGram": 9.4,
+      "terpenes": [
+        "Myrcen",
+        "Linalool",
+        "Humulen",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,40 €/g): Indica · THC 31 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-30-1-ejz-ca-el-jefe-zoap",
+      "name": "Enua 30/1 EJZ CA El Jefe Zoap",
+      "cultivar": "CA El Jefe Zoap",
+      "type": "Hybrid",
+      "thc": 28,
+      "cbd": 1,
+      "pricePerGram": 9.45,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Humulen"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,45 €/g): Hybrid · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-tyson-2-0-24-1-exodus",
+      "name": "TYSON 2.0 24/1 Exodus",
+      "cultivar": ".0 24/1 Exodus",
+      "type": "Hybrid",
+      "thc": 24.11,
+      "cbd": 1,
+      "pricePerGram": 9.49,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Ocimen",
+        "Myrcen",
+        "Alpha-Pinen",
+        "Terpinolen",
+        "Linalool"
+      ],
+      "aroma": "Zitrus, Hopfen, würzige Note",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,49 €/g): Hybrid · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-ultra-es-cdlc-chem-de-la-chem",
+      "name": "Cannamedical Sativa ultra ES CDLC Chem de la Chem",
+      "cultivar": "Cannamedical Sativa ultra ES CDLC Chem de la Chem",
+      "type": "Sativa",
+      "thc": 28,
+      "cbd": 0.5,
+      "pricePerGram": 9.5,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,50 €/g): Sativa · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-demecan-craft-cali-26-01-hawaiian-rain-x-permanent-marker",
+      "name": "Demecan Craft Cali 26:01 Hawaiian Rain X Permanent Marker",
+      "cultivar": "Demecan Craft Cali 26:01 Hawaiian Rain X Permanent Marker",
+      "type": "Indica",
+      "thc": 26,
+      "cbd": 0.5,
+      "pricePerGram": 9.55,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,55 €/g): Indica · THC 26 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-cannamedical-sativa-forte-venomz-eve",
+      "name": "Cannamedical Sativa forte Venomz Eve",
+      "cultivar": "Cannamedical Sativa forte Venomz Eve",
+      "type": "Sativa",
+      "thc": 24,
+      "cbd": 0.5,
+      "pricePerGram": 9.6,
+      "terpenes": [
+        "Terpinolen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,60 €/g): Sativa · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-enua-27-1-gpu-ca-gastro-pop-ultra",
+      "name": "enua 27/1 GPU CA Gastro Pop Ultra",
+      "cultivar": "CA Gastro Pop Ultra",
+      "type": "Indica",
+      "thc": 27,
+      "cbd": 0.5,
+      "pricePerGram": 9.7,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,70 €/g): Indica · THC 27 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-aleph-red-30-1-hokuzai",
+      "name": "aleph red 30/1 Hokuzai",
+      "cultivar": "aleph red 30/1 Hokuzai",
+      "type": "Sativa",
+      "thc": 30,
+      "cbd": 0.5,
+      "pricePerGram": 9.75,
+      "terpenes": [
+        "Limonen",
+        "Beta-Caryophyllen",
+        "Myrcen"
+      ],
+      "aroma": "Zitrus, Kiefernharz, frische Kräuter",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,75 €/g): Sativa · THC 30 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-tyson-2-0-28-1-alexander-the-great",
+      "name": "TYSON 2.0 28/1 Alexander The Great",
+      "cultivar": ".0 28/1 Alexander The Great",
+      "type": "Indica",
+      "thc": 28,
+      "cbd": 1,
+      "pricePerGram": 9.8,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,80 €/g): Indica · THC 28 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-25-1-cre-creamy-kees-no-5",
+      "name": "avaay 25/1 CRE Creamy Kees No.5",
+      "cultivar": "Creamy Kees No.5",
+      "type": "Indica",
+      "thc": 25,
+      "cbd": 0.5,
+      "pricePerGram": 9.8,
+      "terpenes": [
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Linalool"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,80 €/g): Indica · THC 25 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-signature-31-1-gog-gossip-gun",
+      "name": "avaay SIGNATURE 31/1 GOG Gossip Gun",
+      "cultivar": "avaay SIGNATURE 31/1 GOG Gossip Gun",
+      "type": "Indica",
+      "thc": 31,
+      "cbd": 0.5,
+      "pricePerGram": 9.84,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,84 €/g): Indica · THC 31 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-24-1-iuvo-oc-rainbow-chip",
+      "name": "24/1 IUVO OC Rainbow Chip",
+      "cultivar": "24/1 IUVO OC Rainbow Chip",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 1,
+      "pricePerGram": 9.94,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,94 €/g): Indica · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-growmotion-tj27-tricho-jordan",
+      "name": "GrowMotion TJ27 Tricho Jordan",
+      "cultivar": "GrowMotion TJ27 Tricho Jordan",
+      "type": "Indica",
+      "thc": 27,
+      "cbd": 1,
+      "pricePerGram": 9.99,
+      "terpenes": [
+        "Myrcen",
+        "Limonen",
+        "Alpha-Pinen"
+      ],
+      "aroma": "Erdige Kräuter, Beere, Gewürz",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,99 €/g): Indica · THC 27 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-growmotion-sbc24-super-buff-cherry",
+      "name": "GrowMotion SBC24 Super Buff Cherry",
+      "cultivar": "GrowMotion SBC24 Super Buff Cherry",
+      "type": "Indica",
+      "thc": 24,
+      "cbd": 1,
+      "pricePerGram": 9.99,
+      "terpenes": [
+        "Humulen",
+        "Linalool",
+        "Myrcen",
+        "Beta-Caryophyllen",
+        "Limonen"
+      ],
+      "aroma": "Süße Beere, Lavendel, Vanille",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (9,99 €/g): Indica · THC 24 % · Preis von vor 47 Tagen"
+    },
+    {
+      "id": "cp-avaay-signature-34-1-ogc-ocean-grown-cookies",
+      "name": "avaay SIGNATURE 34/1 OGC Ocean Grown Cookies",
+      "cultivar": "avaay SIGNATURE 34/1 OGC Ocean Grown Cookies",
+      "type": "Indica",
+      "thc": 34,
+      "cbd": 0.5,
+      "pricePerGram": 10.9,
+      "terpenes": [
+        "Beta-Caryophyllen",
+        "Myrcen",
+        "Humulen"
+      ],
+      "aroma": "Schwarzer Pfeffer, Erde, Hopfen",
+      "imageUrl": null,
+      "notes": "CannaPreis Kraut Kurier (10,90 €/g): Indica · THC 34 % · Preis von vor 47 Tagen"
+    }
+  ]
+}
